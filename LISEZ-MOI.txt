@@ -1,0 +1,12 @@
+ROBOT PRIX VITRINIA
+
+Ce dépôt contient le robot qui met à jour les prix du comparateur toutes les heures (GitHub Actions, hh:17 UTC).
+
+Ce que fait le robot à chaque passage :
+- lit les prix chez chaque vendeur (balise Schema.org, puis Shopify en repli) ;
+- vérifie la devise, le titre du produit (must_match / must_not_match) et refuse un écart de prix anormal (garde l'ancien, signalé dans prix-report.json) ;
+- respecte robots.txt, espace ses requêtes (2 s par site) et ne contourne JAMAIS un blocage ;
+- découvre de nouveaux produits dans les catalogues publics (Shopify / WooCommerce) et ne les publie que si le même code-barres existe dans au moins 2 pays (sinon candidates.json pour contrôle) ;
+- écrit prix-data.json, prix-history.json et prix-report.json, et ne commit que si quelque chose a changé.
+
+Ajouter des boutiques à explorer : sources.json. Ajouter un produit précis : products.json.
