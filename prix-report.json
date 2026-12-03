@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-03T11:07Z",
+ "ts": "2026-12-03T11:52Z",
  "reseau": {
-  "ok": 32,
+  "ok": 34,
   "fail": 0,
   "blocked": 1,
   "robots": 0
  },
- "produits": 14,
- "offres": 57,
+ "produits": 15,
+ "offres": 59,
  "suspect": [],
  "stale": [],
  "no_data": []

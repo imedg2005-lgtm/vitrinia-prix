@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "id": "gtin-6290360598888",
+  "cat": "parfums",
+  "emoji": "🌸",
+  "name": {
+   "fr": "Lattafa Afeef – Eau de Parfum 100ml",
+   "ar": "Lattafa Afeef – Eau de Parfum 100ml",
+   "en": "Lattafa Afeef – Eau de Parfum 100ml"
+  },
+  "maker": "Lattafa",
+  "img": "https://cdn.shopify.com/s/files/1/0777/4964/9640/files/lattafa-afeef-notes-flatlay.png?v=1793732452",
+  "specs": [
+   {
+    "k": {
+     "fr": "Code-barres",
+     "ar": "الباركود",
+     "en": "Barcode"
+    },
+    "v": {
+     "fr": "6290360598888",
+     "ar": "6290360598888",
+     "en": "6290360598888"
+    }
+   }
+  ],
+  "offers": {
+   "TN": [],
+   "SA": [],
+   "CA": [
+    {
+     "s": "Alkheyma",
+     "p": 50.0,
+     "c": "CAD",
+     "u": "https://alkheyma.com/products/lattafa-afeef-100ml-edp"
+    },
+    {
+     "s": "Sara Sakina",
+     "p": 69.99,
+     "c": "CAD",
+     "u": "https://sarasakina.com/products/afeef"
+    }
+   ]
+  }
+ }
+]
