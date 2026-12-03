@@ -105,17 +105,16 @@ def write_history(products):
     if HIST.exists():
         try: h = json.loads(HIST.read_text(encoding="utf-8")).get("h", {})
         except Exception: h = {}
-    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    today = datetime.date.today().isoformat()
     for p in products:
         for k, offers in p["offers"].items():
             ok = [o for o in offers if not o.get("oos") and not o.get("stale")]
             if not ok: continue
             best = min(ok, key=lambda o: o["p"] / RATES[o["c"]])
             series = h.setdefault(p["id"], {}).setdefault(k, [])
-            # un point à chaque changement de prix (montées et descentes), plus un point par jour
-            if not series or series[-1][1] != best["p"] or series[-1][2] != best["c"] or str(series[-1][0])[:10] != stamp[:10]:
-                series.append([stamp, best["p"], best["c"]])
-            del series[:-2000]
+            if series and series[-1][0] == today: series[-1] = [today, best["p"], best["c"]]
+            else: series.append([today, best["p"], best["c"]])
+            del series[:-400]  # on garde environ 13 mois
     HIST.write_text(json.dumps({"h": h}, ensure_ascii=False), encoding="utf-8")
     print("écrit", HIST)
 
@@ -145,7 +144,11 @@ def main():
                     REPORT["suspect"].append(f"{pid}/{vname}: {prev['p']} -> {price}")
                     price = None
                 if price:
-                    offers[country].append({"s": vname, "p": price, "c": CUR[country], "u": url}); live[country].add(vname)
+                    off = {"s": vname, "p": price, "c": CUR[country], "u": url}
+                    _n = datetime.datetime.now(datetime.timezone.utc); _st = _n.strftime("%Y-%m-%dT%H:%MZ"); _cut = (_n - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%MZ")
+                    if prev and price < prev["p"] * 0.99: off["was"], off["dts"] = prev["p"], _st   # baisse détectée
+                    elif prev and prev.get("was") and price == prev["p"] and prev.get("dts", "") >= _cut: off["was"], off["dts"] = prev["was"], prev["dts"]   # promo encore récente (7 jours)
+                    offers[country].append(off); live[country].add(vname)
                 elif (pid, country, vname) in old_offers:
                     keep = old_offers[(pid, country, vname)]; keep["stale"] = True; offers[country].append(keep); REPORT["stale"].append(f"{pid}/{vname}")
                 else:
