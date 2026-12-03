@@ -1,0 +1,14 @@
+{
+ "TN": [
+  {"vendor": "Prosport", "site": "https://www.prosport.tn", "kind": "shopify", "feeds": ["/collections/samba", "/collections/air-force", "/collections/adidas", "/collections/new-balance", "/collections/air-max"], "cat": "sport"},
+  {"vendor": "Riha", "site": "https://riha.tn", "kind": "shopify", "feeds": ["/collections/all"], "cat": "parfums"},
+  {"vendor": "Variety", "site": "https://varietyperfumes.tn", "kind": "woo", "feeds": ["/"], "cat": "parfums"},
+  {"vendor": "La Fleurette", "site": "https://lafleurette.tn", "kind": "woo", "feeds": ["/"], "cat": "parfums"}
+ ],
+ "SA": [],
+ "CA": [
+  {"vendor": "Sara Sakina", "site": "https://sarasakina.com", "kind": "shopify", "feeds": ["/collections/all"], "cat": "parfums"},
+  {"vendor": "Alkheyma", "site": "https://alkheyma.com", "kind": "shopify", "feeds": ["/collections/all"], "cat": "parfums"},
+  {"vendor": "MyPerfumeShop.ca", "site": "https://www.myperfumeshop.ca", "kind": "shopify", "feeds": ["/collections/all"], "cat": "parfums"}
+ ]
+}
