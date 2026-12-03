@@ -11,6 +11,18 @@ def digits(s):
     d = re.sub(r"\D", "", str(s or ""))
     return d if len(d) in (8, 12, 13, 14) and not set(d) <= {"0"} else None
 
+def _was(v):
+    try:
+        w = float(v.get("compare_at_price")); p = float(v.get("price"))
+        return w if w > p * 1.02 else None
+    except Exception: return None
+
+def _woo_was(pr):
+    try:
+        u = 10 ** int(pr.get("currency_minor_unit", 2)); w = int(pr.get("regular_price")) / u; p = int(pr.get("price")) / u
+        return w if w > p * 1.02 else None
+    except Exception: return None
+
 def shopify(src, country):
     out = []
     for feed in src["feeds"]:
@@ -28,7 +40,7 @@ def shopify(src, country):
                     title = p["title"] + ("" if v.get("title") in (None, "Default Title") else " – " + v["title"])
                     img = (p.get("images") or [{}])[0].get("src")
                     out.append({"vendor": src["vendor"], "country": country, "title": title, "brand": p.get("vendor"), "price": price,
-                                "cur": CUR[country], "url": f"{src['site']}/products/{p['handle']}", "img": img, "gtin": digits(v.get("barcode") or v.get("sku"))})
+                                "cur": CUR[country], "url": f"{src['site']}/products/{p['handle']}", "img": img, "gtin": digits(v.get("barcode") or v.get("sku")), "was": _was(v)})
             if len(items) < 250: break
     return out
 
@@ -47,7 +59,7 @@ def woo(src, country):
             if not p.get("is_in_stock", True) or price <= 0: continue
             img = (p.get("images") or [{}])[0].get("src")
             out.append({"vendor": src["vendor"], "country": country, "title": re.sub("<[^>]+>", "", p.get("name", "")), "brand": None, "price": price,
-                        "cur": CUR[country], "url": p.get("permalink"), "img": img, "gtin": digits(p.get("sku"))})
+                        "cur": CUR[country], "url": p.get("permalink"), "img": img, "gtin": digits(p.get("sku")), "was": _woo_was(pr)})
         if len(items) < 100: break
     return out
 
@@ -77,7 +89,9 @@ def run():
         if not comparable(lst): continue
         first = lst[0]; offers = {"TN": [], "SA": [], "CA": []}
         for c in sorted(lst, key=lambda c: c["price"]):
-            offers[c["country"]].append({"s": c["vendor"], "p": c["price"], "c": c["cur"], "u": c["url"]})
+            o = {"s": c["vendor"], "p": c["price"], "c": c["cur"], "u": c["url"]}
+            if c.get("was"): o["was"] = c["was"]
+            offers[c["country"]].append(o)
         t = first["title"]
         auto.append({"id": f"gtin-{g}", "cat": first.get("cat"), "emoji": {"parfums": "🌸", "sport": "👟"}.get(first.get("cat"), "🛍️"),
                      "name": {"fr": t, "ar": t, "en": t}, "maker": first.get("brand"), "img": first.get("img"), "specs": [{"k": {"fr": "Code-barres", "ar": "الباركود", "en": "Barcode"}, "v": {"fr": g, "ar": g, "en": g}}], "offers": offers})
