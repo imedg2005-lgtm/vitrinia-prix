@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "ts": "2026-12-03T11:52Z",
+ "ts": "2026-12-03T12:03Z",
  "rates": {
   "TND": 1,
   "SAR": 1.2184,
@@ -1753,13 +1753,15 @@
       "s": "Alkheyma",
       "p": 50.0,
       "c": "CAD",
-      "u": "https://alkheyma.com/products/lattafa-afeef-100ml-edp"
+      "u": "https://alkheyma.com/products/lattafa-afeef-100ml-edp",
+      "was": 57.0
      },
      {
       "s": "Sara Sakina",
       "p": 69.99,
       "c": "CAD",
-      "u": "https://sarasakina.com/products/afeef"
+      "u": "https://sarasakina.com/products/afeef",
+      "was": 104.99
      }
     ]
    }

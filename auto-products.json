@@ -32,13 +32,15 @@
      "s": "Alkheyma",
      "p": 50.0,
      "c": "CAD",
-     "u": "https://alkheyma.com/products/lattafa-afeef-100ml-edp"
+     "u": "https://alkheyma.com/products/lattafa-afeef-100ml-edp",
+     "was": 57.0
     },
     {
      "s": "Sara Sakina",
      "p": 69.99,
      "c": "CAD",
-     "u": "https://sarasakina.com/products/afeef"
+     "u": "https://sarasakina.com/products/afeef",
+     "was": 104.99
     }
    ]
   }
