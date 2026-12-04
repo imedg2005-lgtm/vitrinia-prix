@@ -1,12 +1,14 @@
 {
- "ts": "2026-12-04T22:04Z",
- "offres_lues": 1454,
- "illisibles": 1050,
- "ecarts_publies": 544,
+ "ts": "2026-12-04T23:08Z",
+ "offres_lues": 1444,
+ "illisibles": 1119,
+ "ecarts_publies": 559,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
+  "www.bestbuy.ca",
   "www.decathlon.ca",
+  "www.dior.com",
   "www.ldlc.com",
   "www.materiel.net",
   "www.mytek.tn",
@@ -16,37 +18,37 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2422,
-  "fail": 82,
-  "blocked": 14,
+  "ok": 2486,
+  "fail": 72,
+  "blocked": 17,
   "robots": 1
  },
  "suspects": [
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
+  "ax4145 Amazon.sa: 21 -> 36.95",
   "ax112 Jarir: 700 -> 1299.0",
   "ax116 Jarir: 1500 -> 4499.0",
   "ax176 Jarir: 340 -> 1959.0",
   "ax167 Jarir: 400 -> 1199.0",
   "ax83 Jarir: 80 -> 139.0",
-  "ax3894 Amazon.sa: 16.38 -> 27.09",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
   "ax169 Jarir: 500 -> 2499.0",
   "ax177 Jarir: 300 -> 1499.0",
   "ax170 Jarir: 400 -> 2699.0",
+  "fr616 Rue du Commerce: 128.99 -> 236.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "fr616 Rue du Commerce: 128.99 -> 236.0",
-  "ax4151 Amazon.sa: 21.95 -> 41.99"
+  "ax1642 Amazon.sa: 393.6 -> 662.72"
  ],
- "points_historique": 32,
+ "points_historique": 38,
  "baisses_24h": {
   "TN": 56,
-  "SA": 62,
+  "SA": 64,
   "CA": 6,
-  "FR": 8
+  "FR": 10
  }
 }
