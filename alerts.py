@@ -51,7 +51,17 @@ def drops():
                 pct = round((1 - best["p"] / best["was"]) * 100)
             if pct >= 5:
                 out[k].append({"n": P["name"]["fr"], "s": best["s"], "p": best["p"], "c": best.get("c") or CUR[k], "u": best["u"], "pct": pct})
-    for k in out: out[k].sort(key=lambda x: -x["pct"])
+    try:    # baisses repérées par scrape_all.py (tout le catalogue)
+        for k, rows in json.load(open(HERE / "drops-today.json")).get("d", {}).items():
+            if k in out: out[k] += [r for r in rows if r.get("pct", 0) >= 5]
+    except Exception:
+        pass
+    for k in out:
+        seen, uniq = set(), []
+        for x in sorted(out[k], key=lambda x: -x["pct"]):
+            if x["u"] not in seen:
+                seen.add(x["u"]); uniq.append(x)
+        out[k] = uniq
     return out
 
 def html(k, items):
