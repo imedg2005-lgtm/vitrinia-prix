@@ -1,11 +1,12 @@
 {
- "ts": "2026-12-04T17:23Z",
- "offres_lues": 1474,
- "illisibles": 1125,
- "ecarts_publies": 510,
+ "ts": "2026-12-04T19:23Z",
+ "offres_lues": 1448,
+ "illisibles": 1148,
+ "ecarts_publies": 531,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
+  "www.bestbuy.ca",
   "www.decathlon.ca",
   "www.dior.com",
   "www.ldlc.com",
@@ -17,9 +18,9 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2528,
+  "ok": 2523,
   "fail": 68,
-  "blocked": 15,
+  "blocked": 17,
   "robots": 1
  },
  "suspects": [
@@ -39,13 +40,13 @@
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "ax3894 Amazon.sa: 16.38 -> 27.09"
+  "ax4151 Amazon.sa: 21.95 -> 41.99"
  ],
- "points_historique": 73,
+ "points_historique": 42,
  "baisses_24h": {
   "TN": 56,
-  "SA": 56,
+  "SA": 59,
   "CA": 6,
-  "FR": 4
+  "FR": 6
  }
 }
