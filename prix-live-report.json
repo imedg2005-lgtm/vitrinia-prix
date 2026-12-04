@@ -1,0 +1,49 @@
+{
+ "ts": "2026-12-04T15:41Z",
+ "offres_lues": 1590,
+ "illisibles": 999,
+ "ecarts_publies": 368,
+ "boutiques": 94,
+ "boutiques_bloquees": [
+  "parapharmacie.tn",
+  "www.decathlon.ca",
+  "www.ldlc.com",
+  "www.materiel.net",
+  "www.mytek.tn",
+  "www.nocibe.fr",
+  "www.notino.fr",
+  "www.rona.ca",
+  "www.rueducommerce.fr"
+ ],
+ "reseau": {
+  "ok": 2516,
+  "fail": 73,
+  "blocked": 14,
+  "robots": 1
+ },
+ "suspects": [
+  "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
+  "ax173 Jarir: 800 -> 1499.0",
+  "ax113 Jarir: 300 -> 499.0",
+  "ax112 Jarir: 700 -> 1299.0",
+  "ax116 Jarir: 1500 -> 4499.0",
+  "ax176 Jarir: 340 -> 1959.0",
+  "ax167 Jarir: 400 -> 1199.0",
+  "ax83 Jarir: 80 -> 139.0",
+  "ax123 Jarir: 100 -> 2899.0",
+  "ax109 Jarir: 500 -> 1099.0",
+  "ax164 Jarir: 1200 -> 2799.0",
+  "ax169 Jarir: 500 -> 2499.0",
+  "ax177 Jarir: 300 -> 1499.0",
+  "ax170 Jarir: 400 -> 2699.0",
+  "ax115 Jarir: 150 -> 699.0",
+  "ax4151 Amazon.sa: 21.95 -> 41.99"
+ ],
+ "points_historique": 8140,
+ "baisses_24h": {
+  "TN": 56,
+  "SA": 26,
+  "CA": 5,
+  "FR": 3
+ }
+}
