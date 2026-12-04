@@ -100,7 +100,7 @@ var T={
  ar:{h1:"مقارن الأسعار: تونس · السعودية · كندا · فرنسا",h2:"اختر بلدك ثم قارن سعر المنتج نفسه بين متاجر هذا البلد.",cur:"العملة:",lang:"Français",upd:"آخر تحديث: ",best:"أفضل سعر",foot:"الأسعار هي المعروضة على مواقع المتاجر وتُنقل كما هي: فيترينيا غير مسؤولة عن أخطاء البائعين أو تغيّر أسعارهم. تأكد من السعر والحالة (جديد أو مستعمل) والتوفر عند البائع قبل الشراء. الشحن والجمارك والضمان غير مشمولة بالمقارنة.",ct:{TN:"تونس",SA:"السعودية",CA:"كندا",FR:"فرنسا"},none:"لا توجد عروض",from:"من",orig:"السعر المحلي",s1:"دول",s2:"بائع متصل",s3:"منتج نتابعه",jt:"هل تبيع في تونس أو السعودية أو كندا أو فرنسا؟",jp:"أضف متجرك ومنتجاتك بصورك الخاصة وستظهر أسعارك هنا كل يوم.",jb:"فضاء التجار"}
 };
 var lang="fr",cur="LOCAL",RM=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
-var country="TN",query="",cat="ALL",sortK="rel",rangeD=90,HIST={};
+var MQ=null,MQQ="";var country="TN",query="",cat="ALL",sortK="rel",rangeD=90,HIST={};
 var CATS=[["ALL","🛍️",{fr:"Tout",ar:"الكل",en:"All"}],["telephones","📱",{fr:"Téléphones",ar:"الهواتف",en:"Phones"}],["tv","📺",{fr:"TV",ar:"تلفزيونات",en:"TV"}],["electromenager","🏠",{fr:"Électroménager",ar:"أجهزة منزلية",en:"Appliances"}],["aspirateurs","🧹",{fr:"Aspirateurs",ar:"مكانس",en:"Vacuums"}],["maquillage","💄",{fr:"Maquillage",ar:"مكياج",en:"Makeup"}],["pc","💻",{fr:"Informatique",ar:"كمبيوتر",en:"Computers"}],["outils","🔧",{fr:"Outils",ar:"أدوات",en:"Tools"}],["construction","🏗️",{fr:"Construction",ar:"بناء",en:"Building"}],["peinture","🎨",{fr:"Peinture",ar:"دهانات",en:"Paint"}],["plomberie","🚿",{fr:"Plomberie",ar:"سباكة",en:"Plumbing"}],["electricite","💡",{fr:"Électricité",ar:"كهرباء",en:"Electrical"}],["quincaillerie","🔩",{fr:"Quincaillerie",ar:"عدد وأدوات معدنية",en:"Hardware"}],["chauffage","🔥",{fr:"Chauffage",ar:"تدفئة",en:"Heating"}],["exterieur","🌿",{fr:"Extérieur",ar:"خارجي",en:"Outdoor"}],["rangement","🗄️",{fr:"Rangement",ar:"تخزين",en:"Storage"}],["beaute","🧴",{fr:"Beauté",ar:"عناية وجمال",en:"Beauty"}],["parfums","🌸",{fr:"Parfums",ar:"عطور",en:"Perfume"}],["consoles","🎮",{fr:"Consoles",ar:"ألعاب فيديو",en:"Gaming"}],["sport","⚽",{fr:"Sport",ar:"رياضة",en:"Sport"}]];
 var LC={TN:"TND",SA:"SAR",CA:"CAD",FR:"EUR"};
 var SYM={TND:{fr:"DT",ar:"د.ت",en:"TND"},SAR:{fr:"SAR",ar:"ر.س",en:"SAR"},CAD:{fr:"CAD $",ar:"دولار كندي",en:"CAD $"},EUR:{fr:"€",ar:"يورو",en:"EUR €"}};
@@ -185,7 +185,7 @@ function render(){var kk=country+"|"+cat+"|"+query;if(kk!==LK){LK=kk;LIM=48}var 
  document.getElementById("trust").textContent=t.trust;document.getElementById("lsrt").textContent=t.srt;
  document.getElementById("srt").innerHTML=t.so.concat([{fr:"Plus forte baisse de prix",ar:"أكبر انخفاض في السعر",en:"Biggest price drop"}[lang]]).map(function(x,i){var v=["rel","sv","lo","hi","dr"][i];return '<option value="'+v+'"'+(v===sortK?" selected":"")+'>'+x+'</option>'}).join("");
  var CS=country==="ALL"?["TN","SA","CA","FR"]:[country],n=CS.length,gt="grid-template-columns:repeat("+n+",1fr)",h="",shown=0;
- var FL=DATA.products.filter(function(P){var nm=(P.name.fr+P.name.ar+(P.name.en||"")).toLowerCase();return nm.indexOf(query)>-1&&(cat==="ALL"||P.cat===cat)&&(country==="ALL"||P.offers[country].length)&&pfl(P)}).sort(SORTF);var FT=FL.length;FL.slice(0,LIM).forEach(function(P){shown++;
+ var FL=DATA.products.filter(function(P){var nm=(P.name.fr+P.name.ar+(P.name.en||"")).toLowerCase();return (MQ?MQ.test(nm):nm.indexOf(query)>-1)&&(cat==="ALL"||P.cat===cat)&&(country==="ALL"||P.offers[country].length)&&pfl(P)}).sort(SORTF);var FT=FL.length;FL.slice(0,LIM).forEach(function(P){shown++;
   var mins={},minT={},maxT=0;
   ["TN","SA","CA","FR"].forEach(function(k){var m=null,mt=null;P.offers[k].forEach(function(o){if(o.oos)return;var v=conv(o.p,o.c,tg(k)),vt=conv(o.p,o.c,"TND");if(m===null||v<m)m=v;if(mt===null||vt<mt)mt=vt});mins[k]=m;minT[k]=mt;if(mt>maxT)maxT=mt});
   var bestK=null;["TN","SA","CA","FR"].forEach(function(k){if(minT[k]!==null&&!P.offers[k].every(function(o){return o.approx})&&(bestK===null||minT[k]<minT[bestK]))bestK=k});if(country!=="ALL")bestK=(minT[country]!==null&&!P.offers[country].every(function(o){return o.approx}))?country:null;
@@ -244,7 +244,7 @@ function render(){var kk=country+"|"+cat+"|"+query;if(kk!==LK){LK=kk;LIM=48}var 
  var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".meter i").forEach(function(m){m.style.width=m.dataset.w+"%"});io.unobserve(e.target)}})},{threshold:.15}):null;
  document.querySelectorAll(".prod").forEach(function(p){if(io)io.observe(p);else{p.classList.add("in");p.querySelectorAll(".meter i").forEach(function(m){m.style.width=m.dataset.w+"%"})}});
 }
-document.getElementById("q").oninput=function(e){query=e.target.value.toLowerCase().trim();render()};
+document.getElementById("q").oninput=function(e){query=e.target.value.toLowerCase().trim();MQ=null;render()};
 document.getElementById("cur").onchange=function(e){cur=e.target.value;render()};
 document.getElementById("srt").onchange=function(e){sortK=e.target.value;render()};
 document.querySelectorAll("#langs button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;render()}});
@@ -261,5 +261,141 @@ var FEED=window.PRIX_FEED||"https://raw.githubusercontent.com/imedg2005-lgtm/vit
 try{fetch(FEED+"prix-data.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.products){var byU={};DATA.products.forEach(function(P){["TN","SA","CA","FR"].forEach(function(k){(P.offers[k]||[]).forEach(function(o){byU[o.u]=o})})});var ch=0;j.products.forEach(function(P){["TN","SA","CA","FR"].forEach(function(k){((P.offers||{})[k]||[]).forEach(function(n){var o=byU[n.u];if(o&&typeof n.p==="number"&&n.p>0){if(o.p!==n.p||!!o.oos!==!!n.oos){o.p=n.p;o.oos=n.oos?true:undefined;ch++}if(n.was)o.was=n.was}})})});if(j.date)DATA.date=j.date;if(ch)render()}}).catch(function(){})}catch(e){}
 try{fetch(FEED+"prix-live.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.o){var byU={};DATA.products.forEach(function(P){["TN","SA","CA","FR"].forEach(function(k){(P.offers[k]||[]).forEach(function(o){byU[o.u]=o})})});var ch=0;Object.keys(j.o).forEach(function(u){var o=byU[u],v=j.o[u];if(o&&v&&v[0]>0){if(o.p!==v[0]||!!o.oos!==!!v[1]){o.p=v[0];o.oos=v[1]?true:undefined;ch++}if(v[2]&&v[2]>v[0])o.was=v[2]}});if(ch)render()}}).catch(function(){})}catch(e){}
 try{fetch(FEED+"prix-fr.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.products){DATA.products=DATA.products.concat(j.products);DATA.vendors.FR=j.vendors;render()}}).catch(function(){})}catch(e){}</script>
+<style>
+.nav .lf{display:flex;align-items:center;gap:14px}
+.mmb{font:inherit;font-weight:800;font-size:.9rem;border:0;border-radius:999px;background:var(--t);color:#fff;padding:7px 16px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.mmb:hover{filter:brightness(1.1)}
+#mmo{position:fixed;inset:0;z-index:200;background:rgba(15,23,42,.55);display:none;align-items:flex-start;justify-content:center;padding:14px}
+#mmo.on{display:flex}
+#mmp{position:relative;background:#fff;border-radius:14px;width:min(1180px,100%);max-height:calc(100vh - 28px);display:flex;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35);color:#0b1f3a}
+#mmx{position:absolute;top:10px;inset-inline-end:14px;font-size:30px;line-height:1;border:0;background:none;cursor:pointer;color:#0b1f3a;z-index:2}
+#mmg{flex:0 0 270px;border-inline-end:1px solid #e5e7eb;overflow:auto;padding:6px 0}
+#mmg button{display:block;width:100%;text-align:start;font:inherit;font-weight:800;font-size:1.05rem;color:#0b1f3a;background:none;border:0;padding:13px 22px;cursor:pointer}
+#mmg button.on,#mmg button:hover{background:#d1d5db}
+#mmi{flex:1;overflow:auto;padding:26px 56px 26px 34px;columns:3 200px;column-gap:30px;align-content:start}
+#mmi a{display:block;break-inside:avoid;padding:9px 0;color:#0b1f3a;text-decoration:none;font-size:1rem;cursor:pointer}
+#mmi a:hover{color:var(--t);text-decoration:underline}
+#mmi small{color:#6b7280;font-size:.75rem}
+@media(max-width:700px){#mmp{flex-direction:column;max-height:calc(100vh - 20px)}#mmg{flex:0 0 auto;display:flex;overflow-x:auto;border-inline-end:0;border-bottom:1px solid #e5e7eb;padding:0 40px 0 0}#mmg button{white-space:nowrap;width:auto;padding:12px 14px;font-size:.95rem}#mmi{padding:14px 18px;columns:2 130px}}
+</style>
+<script>
+(function(){
+var G=[
+["💻",{fr:"High-Tech",ar:"التكنولوجيا",en:"High-Tech"},[
+ [{fr:"Smartphones",ar:"هواتف ذكية",en:"Smartphones"},"c","telephones"],
+ [{fr:"Smartwatches",ar:"ساعات ذكية",en:"Smartwatches"},"k","smartwatch|montre connect|watch|ساعة ذكية"],
+ [{fr:"Écouteurs & casques",ar:"سماعات",en:"Earbuds & headphones"},"k","écouteur|ecouteur|casque|airpods|buds|headphone|سماع"],
+ [{fr:"Tablettes",ar:"أجهزة لوحية",en:"Tablets"},"k","tablette|ipad|tablet|galaxy tab"],
+ [{fr:"Powerbanks & chargeurs",ar:"شواحن وباور بانك",en:"Power banks & chargers"},"k","power ?bank|chargeur|charger|شاحن"],
+ [{fr:"Téléviseurs",ar:"تلفزيونات",en:"TVs"},"c","tv"],
+ [{fr:"Ordinateurs portables",ar:"لابتوب",en:"Laptops"},"k","portable|laptop|macbook|notebook|لابتوب","pc"],
+ [{fr:"Ordinateurs de bureau",ar:"كمبيوتر مكتبي",en:"Desktop PCs"},"k","pc de bureau|desktop|unité centrale|pc gamer|all in one|imac","pc"],
+ [{fr:"Écrans & moniteurs",ar:"شاشات",en:"Monitors"},"k","moniteur|monitor|écran pc|ecran pc|شاشة"],
+ [{fr:"Imprimantes",ar:"طابعات",en:"Printers"},"k","imprimante|printer|طابعة"],
+ [{fr:"Cartouches & toners",ar:"حبر وتونر",en:"Ink & toner"},"k","cartouche|toner|encre"],
+ [{fr:"Routeurs & réseau",ar:"راوترات وشبكات",en:"Routers & network"},"k","routeur|router|wifi|switch|modem"],
+ [{fr:"Stockage & mémoire",ar:"تخزين",en:"Storage"},"k","disque dur|ssd|clé usb|cle usb|carte mémoire|micro ?sd|flash"],
+ [{fr:"Claviers & souris",ar:"لوحات مفاتيح وفأرات",en:"Keyboards & mice"},"k","clavier|souris|keyboard|mouse"],
+ [{fr:"Enceintes & barres de son",ar:"مكبرات صوت",en:"Speakers"},"k","enceinte|speaker|barre de son|soundbar|haut-parleur"],
+ [{fr:"Caméras",ar:"كاميرات",en:"Cameras"},"k","caméra|camera|gopro|appareil photo"],
+ [{fr:"Câbles & accessoires",ar:"كابلات وإكسسوارات",en:"Cables & accessories"},"k","câble|cable|coque|étui|etui|support"]
+]],
+["🏠",{fr:"Électroménagers",ar:"أجهزة منزلية",en:"Appliances"},[
+ [{fr:"Tout l’électroménager",ar:"كل الأجهزة المنزلية",en:"All appliances"},"c","electromenager"],
+ [{fr:"Aspirateurs",ar:"مكانس",en:"Vacuums"},"c","aspirateurs"],
+ [{fr:"Réfrigérateurs & congélateurs",ar:"ثلاجات",en:"Fridges & freezers"},"k","réfrigérateur|refrigerateur|frigo|congélateur|congelateur|ثلاجة"],
+ [{fr:"Lave-linge & sèche-linge",ar:"غسالات",en:"Washing machines"},"k","lave-linge|machine à laver|sèche-linge|seche-linge|غسالة"],
+ [{fr:"Climatiseurs",ar:"مكيفات",en:"Air conditioners"},"k","climatiseur|split|clim |مكيف"],
+ [{fr:"Fours & cuisinières",ar:"أفران وطباخات",en:"Ovens & cookers"},"k","four |cuisinière|cuisiniere|plaque|فرن"],
+ [{fr:"Micro-ondes",ar:"ميكروويف",en:"Microwaves"},"k","micro-onde|micro onde|microwave"],
+ [{fr:"Cafetières",ar:"آلات قهوة",en:"Coffee makers"},"k","cafetière|cafetiere|expresso|nespresso|coffee"],
+ [{fr:"Robots & mixeurs",ar:"خلاطات",en:"Blenders & robots"},"k","robot|mixeur|blender|hachoir|خلاط"],
+ [{fr:"Fers à repasser",ar:"مكاوي",en:"Irons"},"k","fer à repasser|fer a repasser|défroisseur|iron"],
+ [{fr:"Ventilateurs & chauffages",ar:"مراوح ومدافئ",en:"Fans & heaters"},"k","ventilateur|chauffage|radiateur|fan|مروحة|مدفأة","electromenager"]
+]],
+["🧴",{fr:"Beauté & Santé",ar:"جمال وصحة",en:"Beauty & Health"},[
+ [{fr:"Beauté & soins",ar:"عناية وجمال",en:"Beauty & care"},"c","beaute"],
+ [{fr:"Parfums",ar:"عطور",en:"Perfumes"},"c","parfums"],
+ [{fr:"Maquillage",ar:"مكياج",en:"Makeup"},"c","maquillage"],
+ [{fr:"Soins du visage",ar:"عناية بالوجه",en:"Face care"},"k","visage|sérum|serum|crème|creme|face"],
+ [{fr:"Soins des cheveux",ar:"عناية بالشعر",en:"Hair care"},"k","shampo|cheveux|capillaire|hair|شعر"],
+ [{fr:"Soins du corps",ar:"عناية بالجسم",en:"Body care"},"k","gel douche|lait corps|corps|body|savon"],
+ [{fr:"Solaire",ar:"واقي الشمس",en:"Sun care"},"k","solaire|spf|sun |sunscreen"],
+ [{fr:"Rasoirs & épilation",ar:"حلاقة",en:"Shaving"},"k","rasoir|épilat|epilat|tondeuse|shaver|trimmer"],
+ [{fr:"Hygiène bucco-dentaire",ar:"العناية بالأسنان",en:"Oral care"},"k","dentifrice|brosse à dents|brosse a dents|toothbrush|oral"]
+]],
+["⚽",{fr:"Moto & Sport",ar:"رياضة ودراجات",en:"Moto & Sport"},[
+ [{fr:"Tout le sport",ar:"كل الرياضة",en:"All sport"},"c","sport"],
+ [{fr:"Vélos",ar:"دراجات",en:"Bikes"},"k","vélo|velo|bicyclette|vtt|bmx|bike"],
+ [{fr:"Trottinettes & scooters",ar:"سكوتر",en:"Scooters"},"k","trottinette|scooter"],
+ [{fr:"Fitness & musculation",ar:"لياقة",en:"Fitness"},"k","tapis de course|haltère|halt|fitness|musculation|banc|yoga"],
+ [{fr:"Camping & randonnée",ar:"تخييم",en:"Camping"},"k","tente|camping|sac de couchage|randonnée|randonnee"],
+ [{fr:"Football & ballons",ar:"كرة قدم",en:"Football"},"k","ballon|football|foot "],
+ [{fr:"Moto & casques",ar:"دراجات نارية",en:"Moto"},"k","moto|casque moto"]
+]],
+["🔧",{fr:"Jardin & Bricolage",ar:"حديقة وأدوات",en:"Garden & DIY"},[
+ [{fr:"Outils",ar:"أدوات",en:"Tools"},"c","outils"],
+ [{fr:"Construction",ar:"بناء",en:"Building"},"c","construction"],
+ [{fr:"Peinture",ar:"دهانات",en:"Paint"},"c","peinture"],
+ [{fr:"Plomberie",ar:"سباكة",en:"Plumbing"},"c","plomberie"],
+ [{fr:"Électricité",ar:"كهرباء",en:"Electrical"},"c","electricite"],
+ [{fr:"Quincaillerie",ar:"عدد معدنية",en:"Hardware"},"c","quincaillerie"],
+ [{fr:"Chauffage",ar:"تدفئة",en:"Heating"},"c","chauffage"],
+ [{fr:"Extérieur & jardin",ar:"حديقة",en:"Outdoor & garden"},"c","exterieur"],
+ [{fr:"Perceuses & visseuses",ar:"مثاقب",en:"Drills"},"k","perceuse|visseuse|drill"]
+]],
+["🎮",{fr:"Jeux & Jouets",ar:"ألعاب",en:"Games & Toys"},[
+ [{fr:"Consoles",ar:"أجهزة ألعاب",en:"Consoles"},"c","consoles"],
+ [{fr:"PlayStation",ar:"بلايستيشن",en:"PlayStation"},"k","playstation|ps5|ps4|sony ps"],
+ [{fr:"Xbox",ar:"إكس بوكس",en:"Xbox"},"k","xbox"],
+ [{fr:"Nintendo",ar:"نينتندو",en:"Nintendo"},"k","nintendo|switch oled|switch lite"],
+ [{fr:"Jeux vidéo",ar:"ألعاب فيديو",en:"Video games"},"k","jeu |jeux|fifa|fc 2|call of duty|game "],
+ [{fr:"Manettes",ar:"أذرع تحكم",en:"Controllers"},"k","manette|controller|dualsense|joy-con"],
+ [{fr:"Jouets",ar:"ألعاب أطفال",en:"Toys"},"k","jouet|lego|poupée|poupee|toy"]
+]],
+["🪑",{fr:"Maison & Bureau",ar:"منزل ومكتب",en:"Home & Office"},[
+ [{fr:"Rangement",ar:"تخزين",en:"Storage"},"c","rangement"],
+ [{fr:"Éclairage",ar:"إضاءة",en:"Lighting"},"k","lampe|ampoule|led |luminaire|éclairage|eclairage"],
+ [{fr:"Décoration & senteurs",ar:"ديكور",en:"Decor & scents"},"k","diffuseur|bougie|décor|decor|vase"],
+ [{fr:"Chaises & bureaux",ar:"كراسي ومكاتب",en:"Chairs & desks"},"k","chaise|fauteuil|bureau |desk|chair"],
+ [{fr:"Cartouches & toners",ar:"حبر وتونر",en:"Ink & toner"},"k","cartouche|toner|encre"]
+]],
+["🕹️",{fr:"Gaming",ar:"جيمنج",en:"Gaming"},[
+ [{fr:"Consoles",ar:"أجهزة ألعاب",en:"Consoles"},"c","consoles"],
+ [{fr:"PC gamer",ar:"كمبيوتر ألعاب",en:"Gaming PCs"},"k","gamer|gaming|rtx|legion|rog|nitro|victus"],
+ [{fr:"Casques gaming",ar:"سماعات جيمنج",en:"Gaming headsets"},"k","casque gaming|headset|casque micro"],
+ [{fr:"Claviers & souris gaming",ar:"ملحقات جيمنج",en:"Gaming peripherals"},"k","clavier gaming|souris gaming|gaming mouse|gaming keyboard"],
+ [{fr:"Manettes",ar:"أذرع تحكم",en:"Controllers"},"k","manette|controller|dualsense"]
+]],
+["🍼",{fr:"Puériculture",ar:"مستلزمات الأطفال",en:"Baby"},[
+ [{fr:"Poussettes",ar:"عربات أطفال",en:"Strollers"},"k","poussette|stroller"],
+ [{fr:"Biberons & allaitement",ar:"رضاعة",en:"Bottles"},"k","biberon|allaitement|tétine|tetine"],
+ [{fr:"Soins bébé",ar:"عناية بالطفل",en:"Baby care"},"k","bébé|bebe|baby|babirose|mustela|biolane"],
+ [{fr:"Sièges auto & lits",ar:"مقاعد سيارة وأسرّة",en:"Car seats & cots"},"k","siège auto|siege auto|lit bébé|lit bebe|cosy"]
+]],
+["👜",{fr:"Mode & Accessoires",ar:"أزياء وإكسسوارات",en:"Fashion & Accessories"},[
+ [{fr:"Montres",ar:"ساعات",en:"Watches"},"k","montre|watch"],
+ [{fr:"Lunettes",ar:"نظارات",en:"Glasses"},"k","lunettes|sunglasses|ray-ban"],
+ [{fr:"Sacs & portefeuilles",ar:"حقائب",en:"Bags"},"k","sac |sacoche|portefeuille|bag|wallet"],
+ [{fr:"Chaussures",ar:"أحذية",en:"Shoes"},"k","chaussure|basket|sneaker|shoe"],
+ [{fr:"Bijoux",ar:"مجوهرات",en:"Jewelry"},"k","bijou|bracelet|collier|jewel"]
+]]
+];
+var H={fr:"Catégories",ar:"الفئات",en:"Categories"},cur0=0;
+function nmOf(P){return (P.name.fr+P.name.ar+(P.name.en||"")).toLowerCase()}
+function cnt(it){var n=0,re=it[1]==="k"?new RegExp(it[2],"i"):null;DATA.products.forEach(function(P){if(country!=="ALL"&&!(P.offers[country]&&P.offers[country].length))return;if(it[1]==="c"){if(P.cat===it[2])n++}else{if(it[3]&&P.cat!==it[3])return;if(re.test(nmOf(P)))n++}});return n}
+var o=document.createElement("div");o.id="mmo";o.innerHTML='<div id="mmp" role="dialog"><button id="mmx" aria-label="X">×</button><div id="mmg"></div><div id="mmi"></div></div>';document.body.appendChild(o);
+var nav=document.querySelector(".nav"),br=nav.querySelector(".brand"),wr=document.createElement("div");wr.className="lf";br.parentNode.insertBefore(wr,br);wr.appendChild(br);var b=document.createElement("button");b.className="mmb";b.id="mm";wr.appendChild(b);
+function lab(){b.innerHTML="☰ <span>"+H[lang]+"</span>"}
+function show(i){cur0=i;var g=G[i];[].forEach.call(document.querySelectorAll("#mmg button"),function(x,j){x.classList.toggle("on",j===i)});var h="";g[2].forEach(function(it,k){var n=cnt(it);if(n)h+='<a data-i="'+k+'">'+it[0][lang]+' <small>('+n+')</small></a>'});document.getElementById("mmi").innerHTML=h||'<a>—</a>'}
+function build(){var h="";G.forEach(function(g,i){h+='<button data-g="'+i+'">'+g[1][lang]+"</button>"});document.getElementById("mmg").innerHTML=h;[].forEach.call(document.querySelectorAll("#mmg button"),function(x){x.onmouseenter=x.onclick=function(){show(+x.dataset.g)}});show(cur0)}
+function open(){build();o.classList.add("on")}
+function close(){o.classList.remove("on")}
+b.onclick=open;document.getElementById("mmx").onclick=close;o.onclick=function(e){if(e.target===o)close()};document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+document.getElementById("mmi").onclick=function(e){var a=e.target.closest("a[data-i]");if(!a)return;var it=G[cur0][2][+a.dataset.i];var qi=document.getElementById("q");if(it[1]==="c"){cat=it[2];query="";MQ=null;if(qi)qi.value=""}else{cat=it[3]||"ALL";query=it[0][lang].toLowerCase();MQQ=query;MQ=new RegExp(it[2],"i");if(qi)qi.value=it[0][lang]}close();render();var t=document.getElementById("cats");window.scrollTo({top:(t?t.offsetTop:0)-10,behavior:"smooth"})};
+var _r=render;render=function(){if(MQ&&query!==MQQ)MQ=null;_r.apply(this,arguments);lab()};
+lab();
+})();
+</script>
 </body>
 </html>
