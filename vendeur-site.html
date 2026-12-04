@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espace marchands | Vitrinia Prix</title>
+<meta name="description" content="Ajoutez votre boutique et vos produits au comparateur de prix Tunisie · Arabie Saoudite · Canada · France.">
+<style>
+:root{--t:#7c3aed;--td:#5b21b6;--bg:#f7f5ff;--ink:#1a1033;--mut:#6b6488;--card:#fff;--line:#e4dcfb;--ok:#ff4d6d;--gold:#ffb703}
+@media(prefers-color-scheme:dark){:root{--bg:#120a26;--ink:#f1ecff;--mut:#a79ccc;--card:#1c1238;--line:#33265c}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+.nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:10px 18px;background:rgba(18,10,38,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12)}
+.nav a{color:#e9e2ff;text-decoration:none;font-weight:600;font-size:.9rem}.nav .brand{color:#fff;font-weight:800}.nav .brand b{background:linear-gradient(90deg,#ffb703,#ff4d6d);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nav nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.nav button{font:inherit;font-size:.8rem;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:3px 10px;cursor:pointer}.nav button.on{background:#fff;color:var(--td)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:54px 16px 70px;background:linear-gradient(135deg,#1e1b4b,#5b21b6 42%,#c026d3 78%,#ff4d6d);background-size:200% 200%;animation:flow 12s ease-in-out infinite alternate}
+@keyframes flow{to{background-position:100% 100%}}
+.orb{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5;pointer-events:none}.o1{width:260px;height:260px;background:#ff4d6d;top:-80px;inset-inline-end:-40px;animation:drift 9s ease-in-out infinite alternate}.o2{width:220px;height:220px;background:#38bdf8;bottom:-90px;inset-inline-start:10%;animation:drift 11s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.2)}}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px;position:relative}
+.hero h1{margin:0 0 10px;font-size:clamp(1.7rem,4.5vw,2.7rem);line-height:1.2;animation:rise .8s both}.hero p{margin:0 0 22px;max-width:640px;opacity:.95;font-size:1.05rem;animation:rise .8s .15s both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.btn{display:inline-block;font:inherit;font-weight:800;background:#fff;color:var(--td);border:0;border-radius:999px;padding:12px 26px;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.btn.p{background:linear-gradient(135deg,var(--td),var(--t));color:#fff}
+h2{font-size:1.5rem;margin:40px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s,box-shadow .25s}.card.in{opacity:1;transform:none}.card:hover{box-shadow:0 12px 34px rgba(124,58,237,.18)}
+.card h3{margin:10px 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--mut);font-size:.93rem}
+.ic{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--t),var(--ok));display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 20px;position:relative}.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;inset-inline-start:18px;width:30px;height:30px;border-radius:50%;background:var(--t);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h3{margin:6px 0 4px;font-size:1.02rem}.step p{margin:0;color:var(--mut);font-size:.92rem}
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 14px 44px rgba(60,20,120,.12)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.row2{grid-template-columns:1fr}}
+label.f{display:block;font-weight:700;font-size:.9rem;margin:12px 0 4px}
+input[type=text],input[type=url],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--t);border-color:transparent}
+textarea{min-height:96px;resize:vertical}
+.chk{display:flex;flex-wrap:wrap;gap:8px}.chk label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.88rem;cursor:pointer;background:var(--bg)}
+.hint{color:var(--mut);font-size:.82rem;margin:4px 0 0}
+.err{color:var(--ok);font-weight:700;font-size:.9rem;min-height:1.3em;margin:10px 0 0}
+.ok{display:none;background:linear-gradient(135deg,rgba(124,58,237,.1),rgba(255,77,109,.1));border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}.ok.show{display:block;animation:rise .5s both}
+.ok pre{direction:ltr;text-align:left;white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:.85rem;max-height:220px;overflow:auto}
+.rules{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:6px 20px}.rules li{margin:12px 0;color:var(--ink)}
+footer{color:var(--mut);font-size:.82rem;padding:30px 0 50px}footer a{color:var(--td);font-weight:700;text-decoration:none;margin-inline-end:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style><style>
+.pr{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px;margin:10px 0;display:grid;gap:8px;grid-template-columns:repeat(2,1fr)}
+.pr .full{grid-column:1/-1}.pr label{font-size:.78rem;color:var(--mut);display:block;margin-bottom:2px}
+.pr input,.pr select{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit}
+.pr .hd{display:flex;justify-content:space-between;align-items:center;font-weight:700}.pr .hd button{border:0;background:transparent;color:var(--ok);cursor:pointer;font:inherit}
+@media(max-width:520px){.pr{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="nav"><a class="brand" href="prix.html">◆ Vitrinia <b>Prix</b></a><nav><a href="prix.html" id="nb"></a><button data-l="fr">FR</button><button data-l="ar">عربي</button><button data-l="en">EN</button></nav></header>
+<section class="hero"><i class="orb o1"></i><i class="orb o2"></i><div class="wrap"><h1 id="h1"></h1><p id="lead"></p><a class="btn" href="#form" id="cta"></a></div></section>
+<div class="wrap">
+<h2 id="t1"></h2>
+<div class="grid" id="ben"></div>
+<h2 id="t2"></h2>
+<div class="steps" id="stp"></div>
+<h2 id="t3"></h2>
+<form class="form" id="form" novalidate>
+<div class="row2"><div><label class="f" for="shop" id="l_shop"></label><input type="text" id="shop" autocomplete="organization"></div>
+<div><label class="f" for="country" id="l_country"></label><select id="country"><option value="TN"></option><option value="SA"></option><option value="CA"></option><option value="FR"></option></select></div></div>
+<div class="row2"><div><label class="f" for="site" id="l_site"></label><input type="url" id="site" placeholder="https://"></div>
+<div><label class="f" for="contact" id="l_contact"></label><input type="tel" id="contact" autocomplete="tel"></div></div>
+<label class="f" for="email" id="l_email"></label><input type="email" id="email" autocomplete="email">
+<label class="f" id="l_cats"></label><div class="chk" id="cats"></div>
+<div class="row2"><div><label class="f" for="count" id="l_count"></label><select id="count"><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select></div><div></div></div>
+<div id="pbox"><label class="f" id="pt"></label><p class="hint" id="ph"></p><div id="prods"></div><button class="btn" type="button" id="addp" style="margin:8px 0 14px"></button></div>
+<label class="f" for="links" id="l_links"></label><textarea id="links"></textarea><p class="hint" id="h_links"></p>
+<label class="f" for="msg" id="l_msg"></label><textarea id="msg" style="min-height:70px"></textarea>
+<p class="hint" id="h_photos"></p>
+<label class="chk" style="margin-top:12px;border:0;padding:0"><input type="checkbox" id="consent"> <span id="l_consent" style="font-size:.88rem"></span></label>
+<p class="err" id="err" role="alert"></p>
+<button class="btn p" type="submit" id="send"></button>
+<div class="ok" id="ok"><b id="ok_t"></b><p id="ok_p" style="margin:6px 0"></p><pre id="recap"></pre><button class="btn p" type="button" id="copy" style="padding:8px 18px"></button></div>
+</form>
+<h2 id="t4"></h2>
+<ul class="rules" id="rules"></ul>
+<footer><a href="prix.html" id="f0"></a><a href="confidentialite.html" id="f1"></a><a href="cookies.html" id="f2"></a></footer>
+</div>
+<script>
+var WA="21623152806";
+var T={
+fr:{nb:"← Comparateur",h1:"Vendez là où les acheteurs comparent.",lead:"Ajoutez votre boutique et vos produits au comparateur Tunisie · Arabie Saoudite · Canada · France : vos prix, vos photos, un lien direct vers votre site.",cta:"Ajouter ma boutique",t1:"Pourquoi nous rejoindre",
+b:[["🌍","Quatre pays, une vitrine","Vos offres sont comparées en Tunisie, en Arabie Saoudite, au Canada et en France, dans la devise de chaque pays."],["📸","Vos propres photos","Votre produit s'affiche avec vos photos et votre fiche, pas une image prise ailleurs."],["🔗","Un lien direct","Chaque offre renvoie vers votre site ou votre page produit : l'acheteur finit sa commande chez vous."]],
+t2:"Comment ça marche",s:[["Vous remplissez le formulaire","Boutique, pays, site, produits. Deux minutes."],["Nous vérifions","Nous contrôlons votre boutique et vos premiers prix avant toute publication."],["Vos prix sont à jour chaque jour","Notre robot lit les prix sur vos pages produit. Sinon, vous nous envoyez un fichier Excel ou CSV."]],
+t3:"Demande d'ajout",l_shop:"Nom de la boutique *",l_country:"Pays *",c:["Tunisie","Arabie Saoudite","Canada","France"],l_site:"Site web *",l_contact:"WhatsApp / téléphone *",l_email:"Email",l_cats:"Catégories de produits",cats:["📱 Téléphones","📺 TV","🏠 Électroménager","🧹 Aspirateurs","💄 Maquillage","🧴 Beauté","🌸 Parfums","➕ Autre"],l_count:"Nombre de produits",l_links:"Liens de vos produits (un par ligne), avec le prix si possible",h_links:"Exemple : https://votre-site.com/produit-1 — 549 DT",l_msg:"Message (facultatif)",h_photos:"Après l'envoi, joignez vos photos dans la conversation WhatsApp qui s'ouvre (fond clair, produit seul, minimum 800 px).",l_consent:"J'accepte que ces informations soient envoyées à Vitrinia Prix pour traiter ma demande (voir la politique de confidentialité).",send:"Envoyer ma demande sur WhatsApp",
+e_shop:"Indiquez le nom de la boutique.",e_site:"Indiquez l'adresse de votre site (https://…).",e_contact:"Indiquez un numéro WhatsApp ou téléphone.",e_consent:"Cochez la case pour continuer.",ok_t:"Presque terminé !",ok_p:"WhatsApp s'est ouvert avec votre demande. Si rien ne s'est ouvert, copiez ce texte et envoyez-le-nous :",copy:"Copier le texte",copied:"Copié ✔",
+t4:"Nos règles",r:["Prix réels et à jour, dans la devise du pays de vente.","Produits réellement en stock ; un produit épuisé est signalé comme tel.","Photos dont vous détenez les droits.","Aucune offre n'est publiée sans vérification, et le classement se fait uniquement par prix."],f0:"Comparateur",f1:"Confidentialité",f2:"Cookies"},
+ar:{nb:"→ المقارن",h1:"بِع حيث يقارن المشترون.",lead:"أضف متجرك ومنتجاتك إلى مقارن تونس · السعودية · كندا · فرنسا: أسعارك وصورك ورابط مباشر إلى موقعك.",cta:"أضف متجري",t1:"لماذا تنضم إلينا",
+b:[["🌍","أربع دول، واجهة واحدة","تُقارَن عروضك في تونس والسعودية وكندا وفرنسا بعملة كل بلد."],["📸","صورك الخاصة","يظهر منتجك بصورك وبطاقته، وليس بصورة من مكان آخر."],["🔗","رابط مباشر","كل عرض يقود إلى موقعك أو صفحة المنتج: يُتمّ المشتري طلبه عندك."]],
+t2:"كيف يعمل",s:[["تملأ الاستمارة","المتجر والبلد والموقع والمنتجات. دقيقتان."],["نتحقق","نراجع متجرك وأسعارك الأولى قبل أي نشر."],["أسعارك محدّثة كل يوم","يقرأ روبوتنا الأسعار من صفحات منتجاتك، وإلا ترسل لنا ملف Excel أو CSV."]],
+t3:"طلب الإضافة",l_shop:"اسم المتجر *",l_country:"البلد *",c:["تونس","السعودية","كندا","فرنسا"],l_site:"الموقع الإلكتروني *",l_contact:"واتساب / هاتف *",l_email:"البريد الإلكتروني",l_cats:"فئات المنتجات",cats:["📱 هواتف","📺 تلفزيونات","🏠 أجهزة منزلية","🧹 مكانس","💄 مكياج","🧴 عناية وجمال","🌸 عطور","➕ أخرى"],l_count:"عدد المنتجات",l_links:"روابط منتجاتك (رابط في كل سطر) مع السعر إن أمكن",h_links:"مثال: https://votre-site.com/produit-1 — 549 DT",l_msg:"رسالة (اختياري)",h_photos:"بعد الإرسال أرفق صورك في محادثة واتساب التي ستُفتح (خلفية فاتحة، المنتج وحده، 800 بكسل على الأقل).",l_consent:"أوافق على إرسال هذه المعلومات إلى Vitrinia Prix لمعالجة طلبي (انظر سياسة الخصوصية).",send:"أرسل طلبي عبر واتساب",
+e_shop:"اكتب اسم المتجر.",e_site:"اكتب عنوان موقعك (https://…).",e_contact:"اكتب رقم واتساب أو هاتف.",e_consent:"ضع علامة في المربع للمتابعة.",ok_t:"تقريباً انتهينا!",ok_p:"فُتح واتساب بطلبك. إن لم يُفتح شيء فانسخ هذا النص وأرسله لنا:",copy:"نسخ النص",copied:"تم النسخ ✔",
+t4:"قواعدنا",r:["أسعار حقيقية ومحدّثة بعملة بلد البيع.","منتجات متوفرة فعلاً؛ المنتج النافد يُشار إليه.","صور تملك حقوقها.","لا يُنشر أي عرض دون تحقق، والترتيب حسب السعر فقط."],f0:"المقارن",f1:"الخصوصية",f2:"ملفات الارتباط"},
+en:{nb:"← Comparator",h1:"Sell where shoppers compare.",lead:"Add your store and products to the Tunisia · Saudi Arabia · Canada · France comparator: your prices, your photos, a direct link to your site.",cta:"Add my store",t1:"Why join us",
+b:[["🌍","Four countries, one showcase","Your offers are compared in Tunisia, Saudi Arabia, Canada and France, in each country's currency."],["📸","Your own photos","Your product appears with your photos and your listing, not an image taken elsewhere."],["🔗","A direct link","Every offer links to your site or product page: shoppers finish their order with you."]],
+t2:"How it works",s:[["You fill in the form","Store, country, site, products. Two minutes."],["We verify","We check your store and your first prices before anything is published."],["Your prices stay current daily","Our robot reads prices from your product pages. Otherwise, send us an Excel or CSV file."]],
+t3:"Request to join",l_shop:"Store name *",l_country:"Country *",c:["Tunisia","Saudi Arabia","Canada","France"],l_site:"Website *",l_contact:"WhatsApp / phone *",l_email:"Email",l_cats:"Product categories",cats:["📱 Phones","📺 TV","🏠 Appliances","🧹 Vacuums","💄 Makeup","🧴 Beauty","🌸 Perfume","➕ Other"],l_count:"Number of products",l_links:"Your product links (one per line), with the price if possible",h_links:"Example: https://your-site.com/product-1 — 549 TND",l_msg:"Message (optional)",h_photos:"After sending, attach your photos in the WhatsApp conversation that opens (light background, product alone, at least 800 px).",l_consent:"I agree that this information is sent to Vitrinia Prix to process my request (see the privacy policy).",send:"Send my request on WhatsApp",
+e_shop:"Enter the store name.",e_site:"Enter your website address (https://…).",e_contact:"Enter a WhatsApp or phone number.",e_consent:"Tick the box to continue.",ok_t:"Almost done!",ok_p:"WhatsApp opened with your request. If nothing opened, copy this text and send it to us:",copy:"Copy text",copied:"Copied ✔",
+t4:"Our rules",r:["Real, current prices in the currency of the selling country.","Products truly in stock; a sold-out product is marked as such.","Photos you own the rights to.","No offer is published without verification, and ranking is by price only."],f0:"Comparator",f1:"Privacy",f2:"Cookies"}};
+var lang="fr";try{var q=localStorage.getItem("prix_prefs");if(q){var p=JSON.parse(q);if(p.lang)lang=p.lang}}catch(e){}
+function $(i){return document.getElementById(i)}
+function render(){var t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.title=t.t3+" | Vitrinia Prix";
+["nb","h1","lead","cta","t1","t2","t3","t4","l_shop","l_country","l_site","l_contact","l_email","l_cats","l_count","l_links","h_links","l_msg","h_photos","l_consent","send","ok_t","ok_p","copy","f0","f1","f2"].forEach(function(k){var e=$(k);if(e)e.textContent=t[k]});
+document.querySelectorAll("#country option").forEach(function(o,i){o.textContent=t.c[i]});
+document.querySelectorAll(".nav button").forEach(function(b){b.classList.toggle("on",b.dataset.l===lang)});
+$("ben").innerHTML=t.b.map(function(x){return'<div class="card"><div class="ic">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>'}).join("");
+$("stp").innerHTML=t.s.map(function(x){return'<div class="step"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>'}).join("");
+var sel=[];document.querySelectorAll("#cats input:checked").forEach(function(c){sel.push(c.dataset.i)});
+$("cats").innerHTML=t.cats.map(function(x,i){return'<label><input type="checkbox" data-i="'+i+'"'+(sel.indexOf(String(i))>-1?" checked":"")+'> '+x+'</label>'}).join("");
+$("rules").innerHTML=t.r.map(function(x){return'<li>'+x+'</li>'}).join("");
+var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+document.querySelectorAll(".card").forEach(function(e){if(io)io.observe(e);else e.classList.add("in")})}
+document.querySelectorAll(".nav button").forEach(function(b){b.onclick=function(){lang=b.dataset.l;render()}});
+var msgText="";
+$("form").onsubmit=function(ev){ev.preventDefault();var t=T[lang],er=$("err");er.textContent="";
+ var shop=$("shop").value.trim(),site=$("site").value.trim(),contact=$("contact").value.trim();
+ if(!shop){er.textContent=t.e_shop;$("shop").focus();return}
+ if(!/^https?:\/\/[^\s.]+\.[^\s]+$/i.test(site)){er.textContent=t.e_site;$("site").focus();return}
+ if(contact.replace(/\D/g,"").length<7){er.textContent=t.e_contact;$("contact").focus();return}
+ var PL=pLines();if(PL.bad){er.textContent=PD[lang].e;return}
+ if(!$("consent").checked){er.textContent=t.e_consent;return}
+ var F=T.fr,cats=[];document.querySelectorAll("#cats input:checked").forEach(function(c){cats.push(F.cats[+c.dataset.i])});
+ msgText="Demande d'ajout de boutique — Vitrinia Prix\nBoutique : "+shop+"\nPays : "+F.c[$("country").selectedIndex]+"\nSite : "+site+"\nContact : "+contact+"\nEmail : "+($("email").value.trim()||"—")+"\nCatégories : "+(cats.join(", ")||"—")+"\nNombre de produits : "+$("count").value+"\nProduits :\n"+(PL.t||"—")+"\nLiens / prix :\n"+($("links").value.trim()||"—")+"\nMessage : "+($("msg").value.trim()||"—")+"\n(Je joins mes photos dans cette conversation.)";
+ $("recap").textContent=msgText;$("ok").classList.add("show");
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msgText),"_blank","noopener");
+ $("ok").scrollIntoView({behavior:"smooth",block:"center"})};
+$("copy").onclick=function(){var t=T[lang];try{navigator.clipboard.writeText(msgText).then(function(){$("copy").textContent=t.copied})}catch(e){var r=document.createRange();r.selectNodeContents($("recap"));var s=getSelection();s.removeAllRanges();s.addRange(r)}};
+
+var PD={
+fr:{pt:"Mes produits (une carte par produit)",ph:"Remplissez une carte par produit : nom, prix affiché sur votre site, lien du produit et lien de la photo. Maximum 20 ; pour plus, envoyez un fichier Excel ou CSV.",add:"+ Ajouter un produit",rm:"Retirer",n:"Produit",f:["Nom du produit *","Marque","Catégorie","Prix affiché *","Ancien prix barré (si promo)","Lien de la page produit *","Lien de la photo (https://…)","État"],st:["Neuf, en stock","Neuf, épuisé","Occasion / reconditionné"],cat:["Téléphones","TV","Électroménager","Aspirateurs","Maquillage","Beauté","Parfums","Informatique","Autre"],e:"Chaque produit doit avoir un nom, un prix et un lien."},
+ar:{pt:"منتجاتي (بطاقة لكل منتج)",ph:"املأ بطاقة لكل منتج: الاسم والسعر المعروض في موقعك ورابط المنتج ورابط الصورة. الحد الأقصى 20؛ للمزيد أرسل ملف Excel أو CSV.",add:"+ إضافة منتج",rm:"حذف",n:"منتج",f:["اسم المنتج *","العلامة التجارية","الفئة","السعر المعروض *","السعر القديم المشطوب (عند العرض)","رابط صفحة المنتج *","رابط الصورة (https://…)","الحالة"],st:["جديد، متوفر","جديد، نفد","مستعمل / مجدّد"],cat:["هواتف","تلفزيونات","أجهزة منزلية","مكانس","مكياج","عناية وجمال","عطور","كمبيوتر","أخرى"],e:"يجب أن يحتوي كل منتج على اسم وسعر ورابط."},
+en:{pt:"My products (one card per product)",ph:"Fill one card per product: name, price shown on your site, product link and photo link. Maximum 20; for more, send an Excel or CSV file.",add:"+ Add a product",rm:"Remove",n:"Product",f:["Product name *","Brand","Category","Displayed price *","Old crossed-out price (if on sale)","Product page link *","Photo link (https://…)","Condition"],st:["New, in stock","New, sold out","Used / refurbished"],cat:["Phones","TV","Appliances","Vacuums","Makeup","Beauty","Perfume","Computers","Other"],e:"Each product needs a name, a price and a link."}};
+var CUR={TN:"DT",SA:"SAR",CA:"CAD",FR:"EUR"},CC=["TN","SA","CA","FR"];
+function curNow(){return CUR[CC[$("country").selectedIndex]]||""}
+function pLabels(){var d=PD[lang];$("pt").textContent=d.pt;$("ph").textContent=d.ph;$("addp").textContent=d.add;
+ document.querySelectorAll(".pr").forEach(function(r,ix){r.querySelector(".hd b").textContent=d.n+" "+(ix+1);r.querySelector(".hd button").textContent=d.rm;
+  r.querySelectorAll("[data-f]").forEach(function(e){var k=+e.dataset.f;var l=e.parentNode.querySelector("label");l.textContent=d.f[k]+((k===3||k===4)?" ("+curNow()+")":"")});
+  r.querySelectorAll("select[data-f='7'] option").forEach(function(o,i){o.textContent=d.st[i]});
+  r.querySelectorAll("select[data-f='2'] option").forEach(function(o,i){o.textContent=d.cat[i]})})}
+function addProd(){var box=$("prods");if(box.children.length>=20)return;var d=PD[lang];var r=document.createElement("div");r.className="pr";
+ r.innerHTML='<div class="hd full"><b></b><button type="button"></button></div>'+
+ '<div class="full"><label></label><input data-f="0" type="text"></div>'+
+ '<div><label></label><input data-f="1" type="text"></div>'+
+ '<div><label></label><select data-f="2">'+d.cat.map(function(x,i){return"<option value=\""+i+"\"></option>"}).join("")+'</select></div>'+
+ '<div><label></label><input data-f="3" type="text" inputmode="decimal"></div>'+
+ '<div><label></label><input data-f="4" type="text" inputmode="decimal"></div>'+
+ '<div class="full"><label></label><input data-f="5" type="url" placeholder="https://"></div>'+
+ '<div class="full"><label></label><input data-f="6" type="url" placeholder="https://"></div>'+
+ '<div class="full"><label></label><select data-f="7">'+d.st.map(function(x,i){return"<option value=\""+i+"\"></option>"}).join("")+'</select></div>';
+ r.querySelector(".hd button").onclick=function(){r.remove();pLabels()};box.appendChild(r);pLabels()}
+function pLines(){var F=PD.fr,out=[],bad=false;
+ document.querySelectorAll(".pr").forEach(function(r,ix){var v=function(k){return r.querySelector('[data-f="'+k+'"]').value.trim()};
+  var any=v(0)||v(1)||v(3)||v(5)||v(6);if(!any)return;
+  if(!v(0)||!v(3)||!v(5)){bad=true;return}
+  out.push((ix+1)+") "+v(0)+" | marque : "+(v(1)||"—")+" | "+F.cat[+v(2)]+" | prix : "+v(3)+" "+curNow()+(v(4)?" (ancien "+v(4)+")":"")+" | "+v(5)+" | photo : "+(v(6)||"—")+" | "+F.st[+v(7)])});
+ return{t:out.join("\n"),bad:bad}}
+var _r0=render;render=function(){_r0();pLabels()};
+$("addp").onclick=addProd;$("country").addEventListener("change",pLabels);addProd();
+render();
+</script></body></html>
