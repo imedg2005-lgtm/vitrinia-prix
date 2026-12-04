@@ -11,8 +11,8 @@ import json, os, sys, time, pathlib, datetime, urllib.request, urllib.error
 
 HERE = pathlib.Path(__file__).parent
 KEY = os.environ.get("BREVO_API_KEY", "")
-SENDER = os.environ.get("BREVO_SENDER", "bot@vitriniaksa.com")
-SITE = os.environ.get("SITE_URL", "https://vitriniaksa.com/prix.html")
+SENDER = os.environ.get("BREVO_SENDER") or "bot@vitriniaksa.com"
+SITE = os.environ.get("SITE_URL") or "https://vitriniaksa.com/prix.html"
 LISTS = {"TN": "Alertes TN", "SA": "Alertes SA", "CA": "Alertes CA", "FR": "Alertes prix"}
 COUNTRY = {"TN": "Tunisie", "SA": "Arabie Saoudite", "CA": "Canada", "FR": "France"}
 SYM = {"TND": "DT", "SAR": "SAR", "CAD": "CAD $", "EUR": "€"}
