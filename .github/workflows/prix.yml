@@ -11,13 +11,18 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python3 scrape.py
+      - name: Catalogue complet (relit une partie des fiches)
+        continue-on-error: true
+        env:
+          BUDGET_S: "1200"
+        run: python3 scrape_all.py
       - name: Alertes e-mail (Brevo)
         continue-on-error: true
         env:
@@ -28,5 +33,5 @@ jobs:
         run: |
           git config user.name "prix-bot"
           git config user.email "bot@vitriniaksa.com"
-          git add prix-data.json prix-history.json prix-report.json auto-products.json candidates.json alerts-state.json img 2>/dev/null || true
+          git add prix-data.json prix-history.json prix-report.json auto-products.json candidates.json alerts-state.json prix-live.json prix-live-report.json live-cursor.json drops-today.json img 2>/dev/null || true
           if git diff --cached --quiet; then echo "rien de nouveau"; else git commit -m "Prix $(date -u +%F\ %H:%M)" && git pull --rebase && git push; fi
