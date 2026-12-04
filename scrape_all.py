@@ -14,7 +14,7 @@ import json, os, re, sys, time, pathlib, datetime, threading, collections
 import net, scrape
 
 HERE = pathlib.Path(__file__).parent
-CAT_URL = os.environ.get("CATALOGUE_URL") or "https://vitriniaksa.com/prix.html"   # la page elle-même = le catalogue
+CAT_URL = os.environ.get("CATALOGUE_URL") or "https://raw.githubusercontent.com/imedg2005-lgtm/vitrinia-prix/main/prix-site.html"   # la page (copie GitHub) = le catalogue
 LIVE = HERE / "prix-live.json"
 CURSOR = HERE / "live-cursor.json"
 HIST = HERE / "prix-history.json"
@@ -38,6 +38,11 @@ def load_catalogue():
         txt = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
         i = txt.index("var DATA=") + len("var DATA=")
         data, _ = json.JSONDecoder().raw_decode(txt[i:])
+        try:  # produits France : fichier séparé
+            rq = urllib.request.Request(CAT_URL.rsplit("/", 1)[0] + "/prix-fr.json", headers={"User-Agent": net.UA})
+            data["products"] = data.get("products", []) + json.loads(urllib.request.urlopen(rq, timeout=60).read().decode("utf-8")).get("products", [])
+        except Exception as e2:
+            print("prix-fr.json illisible :", e2)
     except Exception as e:
         print("catalogue illisible :", e)
         return {"offers": [], "names": {}}
