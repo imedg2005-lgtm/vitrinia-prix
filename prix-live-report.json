@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T10:08Z",
- "offres_lues": 1440,
- "illisibles": 1069,
- "ecarts_publies": 620,
+ "ts": "2026-12-05T11:08Z",
+ "offres_lues": 1460,
+ "illisibles": 1045,
+ "ecarts_publies": 629,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,7 +16,7 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2426,
+  "ok": 2422,
   "fail": 82,
   "blocked": 15,
   "robots": 1
@@ -30,25 +30,21 @@
   "ax176 Jarir: 340 -> 1959.0",
   "ax167 Jarir: 400 -> 1199.0",
   "ax83 Jarir: 80 -> 139.0",
-  "ax1514 Amazon.sa: 24.99 -> 39.99",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
-  "fr616 Rue du Commerce: 128.99 -> 236.0",
   "ax164 Jarir: 1200 -> 2799.0",
   "ax169 Jarir: 500 -> 2499.0",
   "ax177 Jarir: 300 -> 1499.0",
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "ax1642 Amazon.sa: 393.6 -> 662.72",
-  "ax3648 Amazon.sa: 22.78 -> 38.2",
-  "ax3212 Amazon.sa: 100 -> 300.0",
-  "ax3213 Amazon.sa: 100 -> 200.0"
+  "fr616 Rue du Commerce: 128.99 -> 236.0",
+  "ax3894 Amazon.sa: 16.38 -> 27.09"
  ],
- "points_historique": 37,
+ "points_historique": 41,
  "baisses_24h": {
   "TN": 56,
-  "SA": 81,
+  "SA": 87,
   "CA": 6,
   "FR": 19
  }
