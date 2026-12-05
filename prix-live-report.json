@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-05T04:23Z",
- "offres_lues": 1457,
- "illisibles": 1055,
- "ecarts_publies": 589,
+ "ts": "2026-12-05T06:13Z",
+ "offres_lues": 1451,
+ "illisibles": 1054,
+ "ecarts_publies": 605,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,7 +16,7 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2429,
+  "ok": 2422,
   "fail": 82,
   "blocked": 15,
   "robots": 1
@@ -25,6 +25,7 @@
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
+  "fr616 Rue du Commerce: 128.99 -> 236.0",
   "ax112 Jarir: 700 -> 1299.0",
   "ax116 Jarir: 1500 -> 4499.0",
   "ax176 Jarir: 340 -> 1959.0",
@@ -38,13 +39,16 @@
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "ax3894 Amazon.sa: 16.38 -> 27.09"
+  "ax4151 Amazon.sa: 21.95 -> 41.99",
+  "ax4145 Amazon.sa: 21 -> 36.95",
+  "ax1514 Amazon.sa: 24.99 -> 39.99",
+  "ax1642 Amazon.sa: 393.6 -> 662.72"
  ],
- "points_historique": 38,
+ "points_historique": 52,
  "baisses_24h": {
   "TN": 56,
-  "SA": 73,
+  "SA": 77,
   "CA": 6,
-  "FR": 15
+  "FR": 16
  }
 }
