@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "ts": "2026-12-05T00:06Z",
+ "ts": "2026-12-05T01:42Z",
  "rates": {
   "TND": 1,
   "SAR": 1.2184,
@@ -511,7 +511,7 @@
    "emoji": "🌸",
    "cat": "parfums",
    "makerUrl": "https://www.dior.com/en_sa/beauty/products/sauvage-eau-de-toilette-C099641399.html",
-   "img": "img/dior-sauvage-edt-100.jpg",
+   "img": null,
    "specs": [
     {
      "k": {
