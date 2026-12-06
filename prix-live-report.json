@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-06T01:01Z",
- "offres_lues": 1438,
- "illisibles": 1022,
- "ecarts_publies": 704,
+ "ts": "2026-12-06T08:53Z",
+ "offres_lues": 1451,
+ "illisibles": 1138,
+ "ecarts_publies": 753,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,8 +16,8 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2376,
-  "fail": 83,
+  "ok": 2517,
+  "fail": 71,
   "blocked": 15,
   "robots": 1
  },
@@ -25,12 +25,14 @@
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
-  "ax112 Jarir: 700 -> 1299.0",
+  "ax112 Jarir: 700 -> 1999.0",
   "ax116 Jarir: 1500 -> 4499.0",
   "ax176 Jarir: 340 -> 1959.0",
   "ax167 Jarir: 400 -> 1199.0",
+  "ax1399 Amazon.sa: 1098.99 -> 1918.29",
+  "ax1441 Amazon.sa: 526 -> 1159.0",
   "ax83 Jarir: 80 -> 139.0",
-  "ax2458 Amazon.sa: 271.86 -> 526.49",
+  "ax1469 Amazon.sa: 649 -> 1309.0",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
@@ -39,14 +41,13 @@
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "ax3212 Amazon.sa: 100 -> 300.0",
-  "ax3213 Amazon.sa: 100 -> 200.0"
+  "ax3894 Amazon.sa: 16.38 -> 27.09"
  ],
- "points_historique": 95,
+ "points_historique": 113,
  "baisses_24h": {
   "TN": 0,
-  "SA": 34,
+  "SA": 29,
   "CA": 0,
-  "FR": 10
+  "FR": 3
  }
 }
