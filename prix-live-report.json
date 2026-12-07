@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-07T08:25Z",
- "offres_lues": 1424,
- "illisibles": 1164,
- "ecarts_publies": 901,
+ "ts": "2026-12-07T22:53Z",
+ "offres_lues": 1420,
+ "illisibles": 1089,
+ "ecarts_publies": 1006,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,19 +16,23 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2515,
-  "fail": 72,
+  "ok": 2427,
+  "fail": 81,
   "blocked": 15,
   "robots": 1
  },
  "suspects": [
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
+  "cerave-moisturizing-454 SkinLovers: 38.13 -> 11.82",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
   "ax112 Jarir: 700 -> 1999.0",
   "ax116 Jarir: 1500 -> 4499.0",
   "ax176 Jarir: 340 -> 2299.0",
+  "ax3555 Amazon.sa: 117 -> 213.417",
   "ax167 Jarir: 400 -> 1599.0",
+  "ax2731 Amazon.sa: 49 -> 82.0",
+  "ax1642 Amazon.sa: 393.6 -> 720.62",
   "ax83 Jarir: 80 -> 139.0",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
@@ -38,18 +42,16 @@
   "ax170 Jarir: 400 -> 3099.0",
   "ax115 Jarir: 150 -> 849.0",
   "ax108 Jarir: 300 -> 1699.0",
-  "ax3315 Amazon.sa: 99 -> 169.0",
-  "fr616 Rue du Commerce: 128.99 -> 236.0",
-  "ax4151 Amazon.sa: 21.95 -> 41.99",
-  "ax4145 Amazon.sa: 21 -> 36.95",
-  "ax3116 Amazon.sa: 360.87 -> 599.0",
-  "ax1620 Amazon.sa: 20.95 -> 45.99"
+  "ax1822 Amazon.sa: 9109.81 -> 16999.0",
+  "ax2458 Amazon.sa: 271.86 -> 526.49",
+  "ax3212 Amazon.sa: 100 -> 300.0",
+  "ax3213 Amazon.sa: 100 -> 200.0"
  ],
- "points_historique": 127,
+ "points_historique": 224,
  "baisses_24h": {
   "TN": 0,
-  "SA": 57,
+  "SA": 43,
   "CA": 0,
-  "FR": 8
+  "FR": 12
  }
 }
