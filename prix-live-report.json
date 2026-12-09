@@ -1,12 +1,14 @@
 {
- "ts": "2026-12-08T20:30Z",
- "offres_lues": 1440,
- "illisibles": 1156,
- "ecarts_publies": 1161,
+ "ts": "2026-12-09T05:48Z",
+ "offres_lues": 1404,
+ "illisibles": 1193,
+ "ecarts_publies": 1211,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
+  "www.bestbuy.ca",
   "www.decathlon.ca",
+  "www.dior.com",
   "www.ldlc.com",
   "www.materiel.net",
   "www.mytek.tn",
@@ -16,24 +18,22 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2524,
-  "fail": 71,
-  "blocked": 15,
+  "ok": 2523,
+  "fail": 69,
+  "blocked": 17,
   "robots": 1
  },
  "suspects": [
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
+  "fr693 Rue du Commerce: 259.0 -> 445.26",
   "ax112 Jarir: 700 -> 1999.0",
   "ax116 Jarir: 1500 -> 4499.0",
-  "ax1388 Amazon.sa: 599 -> 1099.0",
   "ax110 Jarir: 1799.0 -> 4399.0",
   "ax176 Jarir: 340 -> 2299.0",
   "ax167 Jarir: 400 -> 1599.0",
   "ax83 Jarir: 80 -> 139.0",
-  "fr371 Materiel.net: 978.0 -> 1569.95",
-  "fr447 Materiel.net: 978.0 -> 1569.95",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
@@ -43,23 +43,15 @@
   "ax115 Jarir: 150 -> 849.0",
   "ax108 Jarir: 300 -> 1699.0",
   "fr777 Rue du Commerce: 629.0 -> 189.99",
-  "ax4151 Amazon.sa: 21.95 -> 41.99",
-  "ax4145 Amazon.sa: 21 -> 36.95",
-  "ax4580 Amazon.sa: 13.99 -> 29.99",
-  "ax3559 Amazon.sa: 99 -> 390.0",
-  "ax3116 Amazon.sa: 360.87 -> 599.0",
-  "ax1620 Amazon.sa: 20.95 -> 45.99",
-  "ax3555 Amazon.sa: 117 -> 213.417",
-  "ax2731 Amazon.sa: 49 -> 82.0",
-  "ax1642 Amazon.sa: 393.6 -> 720.62",
-  "ax1822 Amazon.sa: 9109.81 -> 16999.0",
-  "ax2458 Amazon.sa: 271.86 -> 526.49"
+  "ax3212 Amazon.sa: 100 -> 300.0",
+  "ax3213 Amazon.sa: 100 -> 200.0",
+  "ax1399 Amazon.sa: 1098.99 -> 1918.29"
  ],
- "points_historique": 207,
+ "points_historique": 134,
  "baisses_24h": {
   "TN": 0,
-  "SA": 54,
+  "SA": 66,
   "CA": 0,
-  "FR": 24
+  "FR": 25
  }
 }
