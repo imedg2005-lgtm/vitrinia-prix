@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "ts": "2026-12-09T05:48Z",
+ "ts": "2026-12-09T21:01Z",
  "rates": {
   "TND": 1,
   "SAR": 1.2184,
@@ -511,7 +511,7 @@
    "emoji": "🌸",
    "cat": "parfums",
    "makerUrl": "https://www.dior.com/en_sa/beauty/products/sauvage-eau-de-toilette-C099641399.html",
-   "img": null,
+   "img": "img/dior-sauvage-edt-100.jpg",
    "specs": [
     {
      "k": {
@@ -1279,7 +1279,7 @@
    "emoji": "📱",
    "cat": "telephones",
    "makerUrl": "https://www.samsung.com/ca/smartphones/galaxy-s25/specs/",
-   "img": null,
+   "img": "img/galaxy-s25-256.jpg",
    "specs": [
     {
      "k": {
