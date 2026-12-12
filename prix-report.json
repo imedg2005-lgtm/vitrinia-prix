@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T20:56Z",
+ "ts": "2026-12-12T11:09Z",
  "reseau": {
-  "ok": 34,
+  "ok": 30,
   "fail": 0,
-  "blocked": 1,
+  "blocked": 3,
   "robots": 0
  },
  "produits": 15,
