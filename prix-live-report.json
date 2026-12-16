@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-16T12:28Z",
- "offres_lues": 1671,
- "illisibles": 915,
- "ecarts_publies": 1570,
+ "ts": "2026-12-16T21:46Z",
+ "offres_lues": 1381,
+ "illisibles": 1222,
+ "ecarts_publies": 1596,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -17,7 +17,7 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2512,
+  "ok": 2529,
   "fail": 71,
   "blocked": 15,
   "robots": 1
@@ -32,6 +32,7 @@
   "ax176 Jarir: 340 -> 2299.0",
   "ax167 Jarir: 400 -> 1599.0",
   "ax83 Jarir: 80 -> 139.0",
+  "ax1388 Amazon.sa: 599 -> 1099.0",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
@@ -40,22 +41,30 @@
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
+  "ax4159 Amazon.sa: 33.7 -> 58.79",
+  "ax4158 Amazon.sa: 20.9 -> 48.0",
   "fr777 Rue du Commerce: 629.0 -> 189.99",
   "fr787 Rue du Commerce: 539.0 -> 159.99",
-  "ax1399 Amazon.sa: 1098.99 -> 1918.29",
-  "ax1607 Amazon.sa: 2.95 -> 7.29",
-  "ax3575 Amazon.sa: 6.75 -> 19.2",
-  "ax3991 Amazon.sa: 37.95 -> 116.5",
-  "ax1521 Amazon.sa: 40.55 -> 77.1",
-  "ax3582 Amazon.sa: 99 -> 390.0",
-  "ax1624 Amazon.sa: 53.95 -> 109.0",
-  "ax4140 Amazon.sa: 49.45 -> 91.89"
+  "fr209 LDLC: 649.95 -> 1626.4",
+  "fr208 LDLC: 599.95 -> 1493.49",
+  "ax4136 Amazon.sa: 21.0 -> 74.58",
+  "ax4151 Amazon.sa: 21.95 -> 54.05",
+  "ax4605 Amazon.sa: 40.6 -> 88.59",
+  "ax4145 Amazon.sa: 21 -> 36.95",
+  "ax4580 Amazon.sa: 13.99 -> 29.99",
+  "ax1884 Amazon.sa: 719.97 -> 1599.0",
+  "ax1620 Amazon.sa: 20.95 -> 45.99",
+  "ax1514 Amazon.sa: 24.99 -> 42.99",
+  "ax3555 Amazon.sa: 117 -> 213.417",
+  "ax2731 Amazon.sa: 49 -> 82.0",
+  "ax1642 Amazon.sa: 393.6 -> 720.62",
+  "ax1595 Amazon.sa: 10.99 -> 19.44"
  ],
- "points_historique": 224,
+ "points_historique": 182,
  "baisses_24h": {
   "TN": 0,
-  "SA": 53,
+  "SA": 90,
   "CA": 0,
-  "FR": 14
+  "FR": 18
  }
 }
