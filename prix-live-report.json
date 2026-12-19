@@ -1,24 +1,24 @@
 {
- "ts": "2026-12-18T22:50Z",
- "offres_lues": 1367,
- "illisibles": 1138,
- "ecarts_publies": 1656,
+ "ts": "2026-12-19T02:13Z",
+ "offres_lues": 993,
+ "illisibles": 1219,
+ "ecarts_publies": 1651,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
+  "www.bestbuy.ca",
   "www.decathlon.ca",
-  "www.ldlc.com",
+  "www.dior.com",
   "www.materiel.net",
   "www.mytek.tn",
   "www.nocibe.fr",
   "www.notino.fr",
-  "www.rona.ca",
-  "www.rueducommerce.fr"
+  "www.rona.ca"
  ],
  "reseau": {
-  "ok": 2420,
-  "fail": 85,
-  "blocked": 14,
+  "ok": 2104,
+  "fail": 104,
+  "blocked": 16,
   "robots": 1
  },
  "suspects": [
@@ -26,7 +26,6 @@
   "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
-  "ax2626 Amazon.sa: 55 -> 89.0",
   "ax112 Jarir: 700 -> 1399.0",
   "ax116 Jarir: 1500 -> 5999.0",
   "ax176 Jarir: 340 -> 2299.0",
@@ -40,20 +39,31 @@
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
   "ax108 Jarir: 300 -> 1399.0",
-  "fr777 Rue du Commerce: 629.0 -> 189.99",
-  "fr787 Rue du Commerce: 539.0 -> 149.99",
-  "fr784 Rue du Commerce: 355.32 -> 672.57",
-  "ax3212 Amazon.sa: 100 -> 300.0",
-  "ax3213 Amazon.sa: 100 -> 200.0",
-  "ax2085 Amazon.sa: 59.0 -> 171.4",
-  "ax1399 Amazon.sa: 1098.99 -> 1918.29",
-  "ax1441 Amazon.sa: 659.0 -> 1159.0"
+  "ax1607 Amazon.sa: 2.95 -> 13.72",
+  "ax3575 Amazon.sa: 6.75 -> 19.2",
+  "ax3991 Amazon.sa: 37.95 -> 116.5",
+  "ax1521 Amazon.sa: 40.55 -> 67.5",
+  "ax3561 Amazon.sa: 99 -> 175.0",
+  "ax3558 Amazon.sa: 99 -> 250.0",
+  "ax3582 Amazon.sa: 99 -> 390.0",
+  "ax1624 Amazon.sa: 53.95 -> 109.0",
+  "ax4140 Amazon.sa: 49.45 -> 91.89",
+  "ax1388 Amazon.sa: 599 -> 1099.0",
+  "ax4159 Amazon.sa: 33.7 -> 58.79",
+  "ax4158 Amazon.sa: 20.9 -> 48.95",
+  "ax4428 Amazon.sa: 49.0 -> 80.1",
+  "ax4136 Amazon.sa: 21.0 -> 74.58",
+  "ax4151 Amazon.sa: 21.95 -> 54.05",
+  "ax4605 Amazon.sa: 40.6 -> 88.59",
+  "ax3634 Amazon.sa: 25.0 -> 49.95",
+  "ax4145 Amazon.sa: 21 -> 36.95",
+  "ax4580 Amazon.sa: 13.99 -> 29.99"
  ],
- "points_historique": 81,
+ "points_historique": 34,
  "baisses_24h": {
   "TN": 0,
-  "SA": 37,
+  "SA": 36,
   "CA": 1,
-  "FR": 16
+  "FR": 14
  }
 }
