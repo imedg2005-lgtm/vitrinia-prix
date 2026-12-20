@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-20T13:21Z",
- "offres_lues": 1587,
- "illisibles": 962,
- "ecarts_publies": 1655,
+ "ts": "2026-12-20T18:24Z",
+ "offres_lues": 1392,
+ "illisibles": 1228,
+ "ecarts_publies": 1657,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,8 +16,8 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 2465,
-  "fail": 83,
+  "ok": 2548,
+  "fail": 71,
   "blocked": 15,
   "robots": 1
  },
@@ -26,6 +26,7 @@
   "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
+  "ax1525 Amazon.sa: 23.0 -> 43.0",
   "ax112 Jarir: 700 -> 1399.0",
   "ax116 Jarir: 1500 -> 4199.0",
   "ax176 Jarir: 340 -> 2299.0",
@@ -37,24 +38,35 @@
   "ax169 Jarir: 500 -> 2499.0",
   "ax177 Jarir: 300 -> 1499.0",
   "ax170 Jarir: 400 -> 2699.0",
-  "fr777 Rue du Commerce: 629.0 -> 189.99",
   "ax115 Jarir: 150 -> 699.0",
-  "fr787 Rue du Commerce: 539.0 -> 149.99",
+  "ax1521 Amazon.sa: 40.55 -> 67.5",
   "ax108 Jarir: 300 -> 1399.0",
-  "ax3212 Amazon.sa: 100 -> 300.0",
-  "ax3213 Amazon.sa: 100 -> 200.0",
+  "ax3561 Amazon.sa: 99 -> 175.0",
+  "fr777 Rue du Commerce: 629.0 -> 189.99",
+  "fr787 Rue du Commerce: 539.0 -> 149.99",
+  "ax3558 Amazon.sa: 99 -> 250.0",
+  "ax3582 Amazon.sa: 99 -> 390.0",
   "fr784 Rue du Commerce: 355.32 -> 710.81",
-  "fr208 LDLC: 599.95 -> 1416.23",
-  "fr641 Rue du Commerce: 268.0 -> 443.87",
-  "ax4409 Amazon.sa: 61.05 -> 108.44",
-  "ax2085 Amazon.sa: 59.0 -> 171.4",
-  "ax1399 Amazon.sa: 1098.99 -> 1918.29"
+  "ax4140 Amazon.sa: 49.45 -> 91.89",
+  "ax4569 Amazon.sa: 132.01 -> 419.0",
+  "ax1388 Amazon.sa: 599 -> 1099.0",
+  "ax4159 Amazon.sa: 33.7 -> 58.79",
+  "ax2634 Amazon.sa: 79.79 -> 144.88",
+  "ax4428 Amazon.sa: 49.0 -> 80.1",
+  "ax4136 Amazon.sa: 21.0 -> 74.58",
+  "ax4151 Amazon.sa: 21.95 -> 54.05",
+  "ax3634 Amazon.sa: 25.0 -> 49.95",
+  "ax4145 Amazon.sa: 21 -> 36.95",
+  "ax4580 Amazon.sa: 13.99 -> 29.99",
+  "ax3559 Amazon.sa: 99 -> 160.0",
+  "ax3116 Amazon.sa: 263.07 -> 599.0",
+  "ax1884 Amazon.sa: 719.97 -> 1599.0"
  ],
- "points_historique": 76,
+ "points_historique": 78,
  "baisses_24h": {
   "TN": 0,
-  "SA": 36,
+  "SA": 38,
   "CA": 0,
-  "FR": 3
+  "FR": 4
  }
 }
