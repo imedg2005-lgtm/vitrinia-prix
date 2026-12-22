@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-22T16:49Z",
- "offres_lues": 999,
- "illisibles": 1041,
- "ecarts_publies": 1673,
+ "ts": "2026-12-22T21:59Z",
+ "offres_lues": 898,
+ "illisibles": 1164,
+ "ecarts_publies": 1674,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,8 +16,8 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 1894,
-  "fail": 145,
+  "ok": 1920,
+  "fail": 141,
   "blocked": 15,
   "robots": 1
  },
@@ -32,8 +32,6 @@
   "ax176 Jarir: 340 -> 2299.0",
   "ax167 Jarir: 400 -> 1599.0",
   "ax83 Jarir: 80 -> 139.0",
-  "fr777 Rue du Commerce: 629.0 -> 189.99",
-  "fr787 Rue du Commerce: 539.0 -> 149.99",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
@@ -41,16 +39,17 @@
   "ax177 Jarir: 300 -> 1499.0",
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
+  "fr777 Rue du Commerce: 629.0 -> 189.99",
   "ax108 Jarir: 300 -> 1399.0",
+  "fr787 Rue du Commerce: 539.0 -> 149.99",
   "fr784 Rue du Commerce: 355.32 -> 667.92",
-  "fr641 Rue du Commerce: 268.0 -> 440.62",
-  "fr223 LDLC: 257.16 -> 468.46"
+  "fr641 Rue du Commerce: 268.0 -> 440.62"
  ],
- "points_historique": 42,
+ "points_historique": 33,
  "baisses_24h": {
   "TN": 0,
-  "SA": 18,
+  "SA": 0,
   "CA": 0,
-  "FR": 6
+  "FR": 8
  }
 }
