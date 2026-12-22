@@ -1,14 +1,12 @@
 {
- "ts": "2026-12-22T01:27Z",
- "offres_lues": 890,
- "illisibles": 1175,
- "ecarts_publies": 1670,
+ "ts": "2026-12-22T08:56Z",
+ "offres_lues": 898,
+ "illisibles": 1077,
+ "ecarts_publies": 1673,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
-  "www.bestbuy.ca",
   "www.decathlon.ca",
-  "www.dior.com",
   "www.ldlc.com",
   "www.materiel.net",
   "www.mytek.tn",
@@ -18,25 +16,25 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 1921,
-  "fail": 138,
-  "blocked": 18,
+  "ok": 1824,
+  "fail": 150,
+  "blocked": 15,
   "robots": 1
  },
  "suspects": [
   "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
   "ax173 Jarir: 800 -> 1499.0",
-  "fr777 Rue du Commerce: 629.0 -> 189.99",
   "ax113 Jarir: 300 -> 499.0",
-  "fr787 Rue du Commerce: 539.0 -> 149.99",
   "ax112 Jarir: 700 -> 1399.0",
   "ax116 Jarir: 1500 -> 4199.0",
   "ax110 Jarir: 1799.0 -> 4399.0",
   "ax176 Jarir: 340 -> 2299.0",
-  "fr784 Rue du Commerce: 355.32 -> 674.52",
   "ax167 Jarir: 400 -> 1599.0",
+  "fr777 Rue du Commerce: 629.0 -> 189.99",
+  "fr787 Rue du Commerce: 539.0 -> 149.99",
   "ax83 Jarir: 80 -> 139.0",
+  "fr784 Rue du Commerce: 355.32 -> 671.65",
   "ax123 Jarir: 100 -> 2899.0",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
@@ -47,11 +45,11 @@
   "ax108 Jarir: 300 -> 1399.0",
   "fr641 Rue du Commerce: 268.0 -> 443.87"
  ],
- "points_historique": 41,
+ "points_historique": 40,
  "baisses_24h": {
   "TN": 0,
-  "SA": 57,
+  "SA": 18,
   "CA": 0,
-  "FR": 8
+  "FR": 5
  }
 }
