@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-23T22:58Z",
- "offres_lues": 893,
- "illisibles": 1159,
- "ecarts_publies": 1676,
+ "ts": "2026-12-24T03:17Z",
+ "offres_lues": 897,
+ "illisibles": 1074,
+ "ecarts_publies": 1680,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,8 +16,8 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 1906,
-  "fail": 145,
+  "ok": 1818,
+  "fail": 152,
   "blocked": 15,
   "robots": 1
  },
@@ -26,29 +26,32 @@
   "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
-  "fr784 Rue du Commerce: 355.32 -> 705.88",
   "ax112 Jarir: 700 -> 1399.0",
   "ax116 Jarir: 1500 -> 4199.0",
+  "fr777 Rue du Commerce: 629.0 -> 189.99",
+  "fr787 Rue du Commerce: 539.0 -> 149.99",
   "ax110 Jarir: 1799.0 -> 4399.0",
   "ax176 Jarir: 340 -> 2299.0",
   "ax167 Jarir: 400 -> 1599.0",
+  "fr223 LDLC: 257.16 -> 468.46",
+  "fr784 Rue du Commerce: 355.32 -> 705.88",
   "ax83 Jarir: 80 -> 139.0",
+  "fr226 LDLC: 349.0 -> 655.21",
   "ax123 Jarir: 100 -> 2899.0",
-  "fr641 Rue du Commerce: 268.0 -> 440.62",
   "ax109 Jarir: 500 -> 1099.0",
   "ax164 Jarir: 1200 -> 2799.0",
   "ax169 Jarir: 500 -> 2499.0",
   "ax177 Jarir: 300 -> 1499.0",
-  "fr798 Rue du Commerce: 318.24 -> 607.97",
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
-  "ax108 Jarir: 300 -> 1399.0"
+  "ax108 Jarir: 300 -> 1399.0",
+  "fr798 Rue du Commerce: 318.24 -> 607.97"
  ],
- "points_historique": 22,
+ "points_historique": 25,
  "baisses_24h": {
   "TN": 0,
-  "SA": 1,
-  "CA": 1,
-  "FR": 11
+  "SA": 2,
+  "CA": 0,
+  "FR": 12
  }
 }
