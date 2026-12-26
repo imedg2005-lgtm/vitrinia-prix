@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-26T16:27Z",
- "offres_lues": 989,
- "illisibles": 1055,
- "ecarts_publies": 1713,
+ "ts": "2026-12-26T20:55Z",
+ "offres_lues": 897,
+ "illisibles": 1165,
+ "ecarts_publies": 1714,
  "boutiques": 94,
  "boutiques_bloquees": [
   "parapharmacie.tn",
@@ -16,14 +16,14 @@
   "www.rueducommerce.fr"
  ],
  "reseau": {
-  "ok": 1902,
-  "fail": 141,
+  "ok": 1921,
+  "fail": 140,
   "blocked": 15,
   "robots": 1
  },
  "suspects": [
-  "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
+  "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
   "ax173 Jarir: 800 -> 1499.0",
   "ax113 Jarir: 300 -> 499.0",
   "ax112 Jarir: 700 -> 1399.0",
@@ -38,19 +38,16 @@
   "ax177 Jarir: 300 -> 1499.0",
   "ax170 Jarir: 400 -> 2699.0",
   "ax115 Jarir: 150 -> 699.0",
+  "ax108 Jarir: 300 -> 1399.0",
   "fr777 Rue du Commerce: 629.0 -> 189.99",
   "fr787 Rue du Commerce: 539.0 -> 149.99",
-  "ax108 Jarir: 300 -> 1399.0",
-  "fr784 Rue du Commerce: 355.32 -> 645.5",
-  "fr642 Rue du Commerce: 385.0 -> 899.0",
-  "fr798 Rue du Commerce: 318.24 -> 608.02",
-  "fr223 LDLC: 257.16 -> 468.46"
+  "fr784 Rue du Commerce: 355.32 -> 645.5"
  ],
- "points_historique": 29,
+ "points_historique": 23,
  "baisses_24h": {
   "TN": 1,
   "SA": 2,
   "CA": 2,
-  "FR": 2
+  "FR": 3
  }
 }
