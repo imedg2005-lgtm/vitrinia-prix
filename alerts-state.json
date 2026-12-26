@@ -1,8 +1,8 @@
 {
  "sent": {
   "TN": 1796400086.1406453,
-  "SA": 1798110003.216679,
-  "CA": 1797993820.019999,
+  "SA": 1798255374.6075494,
+  "CA": 1798255374.6075494,
   "FR": 1798240697.9144187
  },
  "seen": [
@@ -884,6 +884,10 @@
   "https://www.rueducommerce.fr/p/r24060018780.html|243.0",
   "https://www.rueducommerce.fr/p/r26039501705.html|355.52",
   "https://www.rueducommerce.fr/p/m26100003022.html|887.94",
-  "https://www.rueducommerce.fr/p/m25088959009.html|232.43"
+  "https://www.rueducommerce.fr/p/m25088959009.html|232.43",
+  "https://www.caretobeauty.com/sa/maybelline-lash-sensational-sky-high-mascara-cosmic-black-7-2ml/|53.83",
+  "https://www.caretobeauty.com/sa/the-ordinary-niacinamide-10-zinc-1-30ml|47.65",
+  "https://www.caretobeauty.com/ca/maybelline-lash-sensational-sky-high-mascara-01-very-black-7-2ml|24.4",
+  "https://www.caretobeauty.com/ca/the-ordinary-niacinamide-10-zinc-1-30ml|18.48"
  ]
 }
