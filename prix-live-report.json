@@ -1,1 +1,58 @@
-{"ts": "2026-12-27T07:17Z", "erreur": "catalogue indisponible", "url": "https://raw.githubusercontent.com/imedg2005-lgtm/vitrinia-prix/main/prix-site.html"}
+{
+ "ts": "2026-12-27T14:41Z",
+ "offres_lues": 1116,
+ "illisibles": 857,
+ "ecarts_publies": 1710,
+ "boutiques": 94,
+ "boutiques_bloquees": [
+  "parapharmacie.tn",
+  "www.bestbuy.ca",
+  "www.decathlon.ca",
+  "www.dior.com",
+  "www.ldlc.com",
+  "www.materiel.net",
+  "www.mytek.tn",
+  "www.nocibe.fr",
+  "www.notino.fr",
+  "www.rona.ca",
+  "www.rueducommerce.fr"
+ ],
+ "reseau": {
+  "ok": 1816,
+  "fail": 151,
+  "blocked": 18,
+  "robots": 1
+ },
+ "suspects": [
+  "iphone-16-128 Aleph KSA: 3499.0 -> 3.499",
+  "cerave-moisturizing-454 SkinLovers: 16.89 -> 55.03",
+  "ax173 Jarir: 800 -> 1499.0",
+  "ax113 Jarir: 300 -> 499.0",
+  "ax112 Jarir: 700 -> 1399.0",
+  "ax116 Jarir: 1500 -> 4199.0",
+  "ax176 Jarir: 340 -> 2299.0",
+  "ax167 Jarir: 400 -> 1599.0",
+  "ax83 Jarir: 80 -> 139.0",
+  "fr642 Rue du Commerce: 385.0 -> 899.0",
+  "fr798 Rue du Commerce: 318.24 -> 608.02",
+  "ax123 Jarir: 100 -> 2899.0",
+  "ax109 Jarir: 500 -> 1099.0",
+  "ax164 Jarir: 1200 -> 2799.0",
+  "ax169 Jarir: 500 -> 2499.0",
+  "ax177 Jarir: 300 -> 1499.0",
+  "ax170 Jarir: 400 -> 2699.0",
+  "ax115 Jarir: 150 -> 699.0",
+  "ax108 Jarir: 300 -> 1399.0",
+  "fr234 Rue du Commerce: 299.95 -> 589.95",
+  "fr234 LDLC: 299.95 -> 589.95",
+  "fr777 Rue du Commerce: 629.0 -> 189.99",
+  "fr787 Rue du Commerce: 539.0 -> 149.99"
+ ],
+ "points_historique": 33,
+ "baisses_24h": {
+  "TN": 2,
+  "SA": 0,
+  "CA": 0,
+  "FR": 2
+ }
+}
